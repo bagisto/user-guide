@@ -20,7 +20,7 @@ This is what a shopper does on the storefront:
 
 The search results open for the first keyword. Above the results, the photo is shown beside **Analyzed Keywords:** and the keywords found. The shopper can click another keyword to search for it instead. The keywords go straight to the search, without your review.
 
-If the file isn't an image, the shopper sees "Only images (.jpeg, .jpg, .png, ..) are allowed." If it's larger than 2 MB, they see "Size Limit Error". An image in another format, such as a HEIC photo from a phone, shows "Something went wrong, please try again later."
+If the file isn't an image, the shopper sees "Only images (.jpeg, .jpg, .png, ..) are allowed." If it's larger than 2 MB, they see "Size Limit Error". An image in another format, such as a HEIC photo from a phone, is refused with a message listing the formats that are accepted.
 
 ## With and without AI image search
 
@@ -31,6 +31,8 @@ The camera icon works even when AI image search is off, with a simpler way of re
 | **Who recognizes the photo** | The model you chose, at your AI provider | A basic recognition model that runs in the shopper's browser |
 | **What it finds** | Product type, material, color, style, a visible brand and key features | General names of common objects |
 | **If recognition fails** | The browser model is used instead | The shopper sees "Something went wrong, please try again later." |
+
+An SVG image is always recognized in the shopper's browser, even with AI image search on.
 
 ## What you control
 
@@ -46,3 +48,5 @@ To set everything up, see [Enable the storefront features](../configure/magic-ai
 ### Photos leave your store
 
 The photo is uploaded to your store so it can be shown beside the results. With AI image search on, it's also sent to the provider of the chosen model. If your privacy policy lists the services that process visitor data, add that provider.
+
+From Bagisto 2.5.1, your store keeps an uploaded photo only for the day it was uploaded. A scheduled task deletes the photos of every earlier day shortly after midnight, as long as your store's [scheduled tasks](../getting-started/scheduled-tasks.md) run. On Bagisto 2.5.0, uploaded photos are kept until someone deletes them from the server.

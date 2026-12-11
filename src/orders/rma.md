@@ -169,7 +169,7 @@ The request opens with the status **Pending Review**.
 - An order can still be listed after its items were refunded or canceled on the order; the form then says **Item not available for RMA**.
 - **Return/Refund** is offered when part of the item is invoiced and not refunded, up to that quantity.
 - **Cancel-items** is offered when part of the item isn't invoiced or canceled, up to that quantity.
-- In the admin panel, the quantity limit doesn't subtract quantity already in other requests, so check the item's requests first.
+- The quantity also can't be more than the item's ordered quantity less what earlier requests for it already claim. A larger quantity is refused when you click **Save**.
 
 ### The request page
 
@@ -320,5 +320,5 @@ No email is sent when a customer cancels, solves or reopens a request. Customers
 
 A role needs **RMA** under **Sales**, with:
 
-- **RMA Requests** to see and handle requests, and **Create** to create them. Opening a request from the **Requests** screen also needs **Create**;
+- **RMA Requests** to see, open and handle requests, and **Create** to create them;
 - **RMA Reasons**, **RMA Rules**, **RMA Statuses** and **Custom Fields**, each with **Create**, **Edit** and **Delete** as needed.

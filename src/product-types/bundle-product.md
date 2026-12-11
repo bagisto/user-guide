@@ -58,6 +58,6 @@ products already chosen, and a **Total Amount** that updates as shoppers choose.
 - For **Select** and **Radio** options, shoppers can change the quantity of the product
   they choose.
 - For **Checkbox** and **Multiselect** options, each product's **Default Qty** is used.
-- A **Select**, **Radio** or **Multiselect** option that isn't required also offers **None**.
+- A **Select**, **Radio** or **Multiselect** option that isn't required also offers **None**. A shopper who leaves it on **None** buys the bundle without that option. On Bagisto 2.5.2 and earlier, a **Select** or **Radio** option left on **None** stops the bundle being added to the cart.
 
 <ImagePopup src="/images/bundle-product/output.png" alt="Bundle product page with the Select Jeans and Select Jacket options" />

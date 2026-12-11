@@ -34,6 +34,7 @@ When **Automatically generate the invoice after placing an order** is on for **C
 | **Pending** | Not paid yet. The **Invoices** screen shows how many days are left, such as **3 day(s) left**, or **Overdue by 2 day(s)** once the due date has passed. The due date is the invoice date plus **Due Duration** in [Invoice Settings](../configure/invoice-settings.md#payment-terms). |
 | **Paid** | Paid. |
 | **Overdue** | Marked as overdue, with how many days it's overdue. |
+| **Refunded** | The invoice has been refunded. Bagisto itself doesn't set this status; a payment extension can. |
 
 A **Pending** invoice becomes **Paid** when the transactions recorded for it add up to its total. Payment reminders are sent only for invoices you set to **Overdue**, as often as [Invoice Reminders](../configure/invoice-settings.md#invoice-reminders) allows. A scheduled task sends them; see [Scheduled Tasks](../getting-started/scheduled-tasks.md).
 
@@ -58,6 +59,8 @@ Your role needs the **Edit** permission under **Sales >> Invoices**.
 5. Click **Agree**.
 
 You'll see **Selected invoice updated successfully.** Changing the status here doesn't change the order's status or add a transaction.
+
+A **Refunded** invoice, or one whose transactions add up to its total, such as an invoice created with **Create Transaction** ticked, keeps its status. If the selection includes one, no invoice is changed, and a message names those invoices, such as **Invoices #3, #5 are refunded or paid through their transactions, so their status cannot be changed.**
 
 ## The invoice page
 

@@ -42,6 +42,8 @@ If an **API Key** is left empty, the store uses the key set for that service in 
 
 Scheduled updates run on the server's task scheduler. If the rates don't update at the set time, ask whoever manages your server to check that the scheduler is running. See [Scheduled Tasks](../getting-started/scheduled-tasks.md).
 
+From Bagisto 2.5.2, the store notices when the rates stop updating. If no update has succeeded for longer than the schedule allows, such as two days on a daily schedule, admin users whose role has the **Configure** permission get the *Exchange rates are out of date* notification, and the **Exchange rates** check on [System Health](./about.md#system-health) needs attention. Check the service's **API Key** and that the scheduler is running.
+
 ## Update the rates now
 
 1. Go to **Settings >> Exchange Rates**.

@@ -62,6 +62,8 @@ The result of **Test Connection** appears next to the button:
 
 Below the result, the host that was tested is shown. When the cluster answers, its version and cluster name follow.
 
+From Bagisto 2.5.2, the store also keeps checking the connection while Elasticsearch is in use. If the cluster stops answering, admin users whose role has the **Configure** permission get the *Search engine is not reachable* notification, and the **Search engine** check on [System Health](./about.md#system-health) needs attention.
+
 ### Build the index
 
 A cluster only returns products that have been indexed. Products are indexed only while **Enable External Search Engine** is on and **Default Search Engine** is **Elasticsearch**. After connecting a cluster for the first time, ask whoever manages the server to run the product indexer. From then on, a product is indexed again whenever it is created, updated or deleted. If your server runs background jobs through a queue, the queue has to be running for these updates. See [Scheduled Tasks](../getting-started/scheduled-tasks.md).

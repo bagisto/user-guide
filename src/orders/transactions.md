@@ -41,7 +41,7 @@ You'll see **Transaction saved successfully.** Instead, you'll see:
 - **Transaction Amount zero** when the amount isn't more than 0;
 - **Transaction Amount exceeds** when the invoice's transactions would add up to more than its total.
 
-When the invoice's transactions add up to its total, the invoice becomes **Paid** and the order moves to **Processing**, or **Completed** if it has a shipment. Check the order's status afterwards. Transactions can't be edited or deleted.
+When the invoice's transactions add up to its total, the invoice becomes **Paid** and the order's status is worked out again: **Completed** if everything that wasn't canceled or refunded is invoiced and shipped, otherwise **Processing**. See [Order statuses](orders.md#order-statuses). Transactions can't be edited or deleted.
 
 ## Record a payment while invoicing
 
@@ -55,4 +55,4 @@ A transaction for the invoice's total is added with the invoice's status. See [C
 
 ## Permissions
 
-A role needs **Transactions** under **Sales**, with **View**. The arrow that opens **Transaction Details** also needs **View** under **Shipments**.
+A role needs **Transactions** under **Sales**, with **View**.

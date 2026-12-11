@@ -49,7 +49,7 @@ You return to **Channels**, where the message *Channel created successfully.* ap
 - When a visitor opens the channel's **Hostname**, Bagisto shows that channel's storefront. If an address doesn't match any channel, the first channel in the list is shown.
 - The storefront menu shows the subcategories of the channel's **Root Category**.
 - A product appears on the channel's storefront only when the channel is selected in the product's **Channels** section.
-- Many settings under **Configure** can differ per channel. When your store has more than one channel, choose the channel at the top of the configuration page.
+- Many settings under **Configure** can differ per channel. From Bagisto 2.5.2 these include the countries shoppers can choose in addresses, under [Configure >> Customer >> Address](../configure/address.md). When your store has more than one channel, choose the channel at the top of the configuration page.
 
 ## Channel fields
 

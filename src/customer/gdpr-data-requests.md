@@ -32,6 +32,7 @@ their requests with the **ID**, **Type**, **Date**, **Message** and **Status**.
 
 The request is listed as **Pending**. The customer receives an email about the request, and so
 does the admin email address set in [Email Settings](../configure/email-settings.md).
+From Bagisto 2.5.2, the request also appears in the admin panel's [notifications](../getting-started/admin-panel.md#notifications) as *New data update request* or *New data deletion request*.
 
 ### Revoke a request
 

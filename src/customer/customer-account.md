@@ -103,14 +103,14 @@ some Order(s) are pending or processing state.*
 To add an address:
 
 1. Click **Add Address**.
-2. Fill in the **Company Name**, **First Name**, **Last Name**, **Email**, **Vat ID**,
+2. Fill in the **Company Name**, **First Name**, **Last Name**, **Email**, **Tax ID (VAT, GSTIN, etc.)**,
    **Street Address**, **Country**, **State**, **City**, **Post Code** and **Phone**.
 3. Tick **Set as Default** to make it the default address.
 4. Click **Save**.
 
 The menu on each address (the three dots) has **Edit**, **Delete** and, on addresses that aren't
-the default, **Set as Default**. Which address fields are required, and how many street lines the
-form has, is set in [Address](../configure/address.md).
+the default, **Set as Default**. Which address fields are required, how many street lines the
+form has and which countries **Country** offers is set in [Address](../configure/address.md).
 
 ## Orders
 
@@ -121,7 +121,7 @@ form has, is set in [Address](../configure/address.md).
 
 The order page shows the items with their status, the totals, the shipping and billing addresses,
 and the shipping and payment methods. The **Invoices**, **Shipments** and **Refunds** tabs appear
-once the order has them.
+once the order has them. When the customer left a note at checkout, it's shown as **Order Note**; see [Checkout](../configure/checkout.md#shopping-cart).
 
 <ImagePopup src="/images/customer/account-order-view.png" alt="An order in My Account with the Reorder button and the Information, Invoices, Shipments and Refunds tabs" />
 

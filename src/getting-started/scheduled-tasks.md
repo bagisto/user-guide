@@ -21,6 +21,7 @@ Real-time admin notifications are optional. They need a real-time messaging serv
 | Reminder emails go out for overdue invoices | Once a day, at 3:00 | [Invoice Settings](../configure/invoice-settings.md) |
 | Product prices are recorded for the lowest-price disclosure, and old records are cleared | Every 15 minutes, and a clean-up once a day | [Omnibus Price Disclosure](../configure/omnibus.md) |
 | Exchange rates are updated from your rates provider | Only when **Scheduled Import** is switched on, daily, weekly or monthly at the time you choose | [Exchange Rates](../configure/exchange-rates-configurations.md) |
+| Photos shoppers searched with are deleted, except today's (from Bagisto 2.5.1) | Every night, just after midnight | [AI Image Search](../generative-ai/image-search.md) |
 
 Times follow your store's time zone.
 
@@ -34,7 +35,8 @@ When your store uses a queue, these wait for the queue worker:
 - recording what shoppers search for. See [Search Terms](../marketing/search-terms.md);
 - running imports. See [Data Transfer](../settings/data-transfer.md);
 - building sitemap files. See [Sitemaps](../marketing/sitemaps.md);
-- sending guests the link to their EU withdrawal request. See [EU Withdrawal](../orders/eu-withdrawal.md).
+- sending guests the link to their EU withdrawal request. See [EU Withdrawal](../orders/eu-withdrawal.md);
+- copying files already uploaded onto Amazon S3 or Cloudflare R2. See [File Management](../configure/file-management.md).
 
 ## Signs that something isn't running
 
@@ -48,3 +50,5 @@ When your store uses a queue, these wait for the queue worker:
 | Exchange rates stay the same after their scheduled time | The scheduler |
 
 If you notice any of these, ask your developer or hosting provider to check that the scheduler runs every minute and that the queue worker is running.
+
+From Bagisto 2.5.2, the store also watches for this itself. When the scheduler or the queue worker stops, admin users whose role has the **Configure** permission get a notification, and **Configure >> About >> System Health** shows the check that needs attention. See [System Health](../configure/about.md#system-health).

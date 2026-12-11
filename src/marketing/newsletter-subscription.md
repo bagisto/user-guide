@@ -10,7 +10,7 @@ Newsletter subscribers are the people who agreed to receive your marketing email
 
 <ImagePopup src="/images/marketing/newsletter-footer.png" alt="The newsletter sign-up form in the storefront footer with an email field and the Subscribe button" />
 
-Shoppers who subscribe in the footer get a confirmation email with a link to unsubscribe. Customers can also unsubscribe at any time by clearing **Subscribe to newsletter** on their profile.
+Shoppers who subscribe in the footer get a confirmation email with a link to unsubscribe. From Bagisto 2.5.3, every campaign email carries an **Unsubscribe** link too, and either link removes the email address from this list and clears the newsletter option on every customer account with that address. See [The unsubscribe link](campaigns.md#the-unsubscribe-link). Customers can also unsubscribe at any time by clearing **Subscribe to newsletter** on their profile.
 
 ## View subscribers
 
@@ -31,4 +31,4 @@ There's no button to add subscribers yourself, because people subscribe from the
 
 When the subscriber has a customer account, the newsletter option on their account changes too.
 
-To remove someone from the list completely, click the delete icon of the subscriber. Deleting also clears **Subscribe to newsletter** on their customer account. For someone without a customer account who asked to unsubscribe, delete their entry, so that [Guest campaigns](campaigns.md#when-campaigns-are-sent) can't reach them.
+To remove someone from the list completely, click the delete icon of the subscriber. Deleting also clears **Subscribe to newsletter** on their customer account. From Bagisto 2.5.3, [Guest campaigns](campaigns.md#when-campaigns-are-sent) skip entries with **Subscribed** set to **False**. On earlier releases, delete the entry of someone without a customer account who asked to unsubscribe, so that Guest campaigns can't reach them.

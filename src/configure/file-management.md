@@ -18,9 +18,25 @@ Uploaded files, such as product images, category banners and the logos in your s
 
 The **Storage** card on the [About](./about.md) screen shows which driver is in use.
 
+If you choose **Amazon S3** or **Cloudflare R2** before its screen has every setting it needs, the screen warns that the driver's settings are incomplete, and uploads keep going to the server's own disk until they are complete. **Amazon S3** needs the **Access Key ID**, **Secret Access Key**, **Region** and **Bucket**, and **Cloudflare R2** the **Account ID**, **Access Key ID**, **Secret Access Key** and **Bucket**, entered on its screen or in the server's environment file.
+
 ### Files already uploaded do not move
 
-Switching the driver changes where **new** uploads go. Files uploaded earlier stay where they were saved, but the store looks for them on the new storage, so copy them across before you switch, or they won't be found on the storefront.
+Switching the driver changes where **new** uploads go. Files uploaded earlier stay where they were saved, but the store looks for them on the new storage, so copy them across, as described below, or they won't be found on the storefront.
+
+### Copy existing files to Amazon S3 or Cloudflare R2
+
+From Bagisto 2.5.1, the **General** screen can copy the files already on the server's disk onto Amazon S3 or Cloudflare R2.
+
+1. Set up the [Amazon S3](#amazon-s3) or [Cloudflare R2](#cloudflare-r2) screen.
+2. Go to **Configure >> File Management >> General**.
+3. Choose that storage as the **Default Storage Driver**.
+4. Click **Save Configuration**. **Sync Existing Files** appears below the driver, with the number of files not on that storage yet, or *Everything is on the configured storage*.
+5. Click **Sync Existing Files**.
+
+The message *Sync started. Files are being copied in the background.* appears. The copy skips files the storage already holds and leaves the originals on the server, so if it stops partway, click the button again to finish it. It runs through the queue, so a store that uses a queue needs its queue worker running; see [Scheduled Tasks](../getting-started/scheduled-tasks.md). For a large store, ask your developer to run the copy on the server instead, as the hint under the button suggests.
+
+Until the copy finishes, files that haven't been copied yet can't be found on the storefront, so choose a quiet time to switch.
 
 ## Amazon S3
 

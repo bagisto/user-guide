@@ -29,12 +29,12 @@ The **Downloadable Links** section lists the files shoppers can buy.
 3. Enter the **Price** added to the product price when a shopper chooses this link. Enter
    `0` for no extra charge.
 4. Enter **Download Allowed**, the number of times a shopper can download the file for
-   each one they buy.
+   each one they buy. Enter `0` for unlimited downloads; from Bagisto 2.5.1 the form accepts it.
 5. Choose the **File Type**: **File** to upload the file, or **URL** to link to a file
    stored elsewhere.
-6. Upload the **File**, or enter the **URL**.
+6. Under **File**, click **Choose File** and pick the file, or enter the **URL**. The chosen file's name appears beside the button, and the bin next to it clears it.
 7. To offer a free preview of this link, choose the **Sample Type**.
-8. Upload the **Sample**, or enter its **URL**.
+8. Under **Sample**, click **Choose File** and pick the sample, or enter its **URL**.
 9. Click **Save**.
 10. Click **Save Product**.
 
@@ -51,7 +51,7 @@ product page, such as a first chapter.
 1. In **Downloadable Samples**, click **Add Sample**. A panel titled **Link** opens.
 2. Enter the **Title**.
 3. Choose the **File Type**: **File** or **URL**.
-4. Upload the **File**, or enter the **URL**.
+4. Under **File**, click **Choose File** and pick the file, or enter the **URL**.
 5. Click **Save**.
 6. Click **Save Product**.
 
@@ -63,10 +63,10 @@ product page, such as a first chapter.
 
 The product page lists the **Samples** anyone can download, and the **Links** to buy, each
 with its price and, when it has one, a **Sample**. Shoppers must tick at least one link before they can
-add the product to the cart.
+add the product to the cart. A downloadable product has no quantity: it goes into the cart once, and adding it again doesn't raise the quantity.
 
 <ImagePopup src="/images/downloadable-product/output.png" alt="Downloadable product page with Samples and Links" />
 
 After the order is invoiced, shoppers download their files from **Downloadable Products** in
-their account, which also shows how many downloads they have left. See
+their account, which also shows how many downloads they have left, or **Unlimited**. See
 [Customer Account](../customer/customer-account.md).

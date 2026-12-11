@@ -137,7 +137,7 @@ Creating or duplicating a section saves it straight away, still hidden from shop
 
 1. In the section editor, click **+** beside **Sections**. The **Create Section** panel opens.
 2. Under **Type**, click the type of section.
-3. Enter a **Name**. It's shown in the **Sections** list, not to shoppers.
+3. Enter a **Name** of up to 255 characters. It's shown in the **Sections** list, not to shoppers.
 
    <ImagePopup src="/images/appearance/create-section.png" alt="The Create Section panel with Product Carousel chosen and the name Summer Picks" />
 

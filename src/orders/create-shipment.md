@@ -20,8 +20,9 @@ Only products that need shipping can be shipped. Virtual and downloadable produc
 
 You'll see **Shipment created successfully**, and the shipment is listed in the order's **Shipments** card.
 
-- **Qty. To Ship** can only be entered for the source you chose, and only when that source has the product in stock.
-- The quantity can't be more than is left to ship, or more than the source has in stock. Otherwise, or when every quantity is 0, you'll see **Qty. Invalid**.
+- **Qty. To Ship** can only be entered for the source you chose, and only when that source has the product in stock or the product doesn't manage its stock.
+- A product that doesn't manage its stock shows a **Stock Not Managed** notice, and its **Qty. Available** reads **Not Tracked**. It can ship from any of the listed sources, and shipping it doesn't change stock levels.
+- The quantity can't be more than is left to ship, or, for a product that manages its stock, more than the source has in stock. Otherwise, or when every quantity is 0, you'll see **Qty. Invalid**.
 - When a product has a return request, the panel shows **An RMA request is available for the product with a quantity of** and the requested quantity, and that quantity is taken off what you can ship. See [RMA](rma.md).
 - You can ship before or after invoicing. If an invoice of the order is still **Pending**, shipping moves the order to **Pending Payment**. See [Order statuses](orders.md#order-statuses).
 - Shipments can't be edited or deleted.

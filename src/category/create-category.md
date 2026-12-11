@@ -106,6 +106,8 @@ See [Products](../product-types/products.md#categories).
 The banner shows at the top of the page in every mode. The **Description** is required
 unless the mode is **Products Only**.
 
+From Bagisto 2.5.3, the description can be moved below the products, and a long one collapsed behind a **Read More** button. Both are set for each channel under **Configure >> Catalog >> Products**, in **Category view page configuration**, with **Description Position** (**Above the Products** by default, or **Below the Products**) and **Collapsible Description**.
+
 <ImagePopup src="/images/category/storefront-category-page.png" alt="Household category page on the storefront with its description, filters and products" />
 
 ### Filterable Attributes

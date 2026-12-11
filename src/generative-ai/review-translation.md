@@ -21,6 +21,7 @@ The review's text is replaced on the shopper's screen by the translation, in the
 
 - **Translations go straight to the shopper, without your review.** Try the feature on a few reviews before you switch it on for a channel.
 - **Each click is a new translation.** Translations aren't stored. Every click on **Translate** sends the review to the provider again, and each one is a separate request that the provider bills.
+- **A visitor can translate up to 10 reviews a minute.** Beyond that, **Translate** shows an error until the minute is up.
 
 ## What you control
 

@@ -6,7 +6,7 @@ Data transfer imports products, customers and tax rates in bulk from a file, so 
 
 | Type | Each row is matched by | Notes |
 |---|---|---|
-| **Products** | SKU | Every product type except downloadable products. |
+| **Products** | SKU | Every product type except downloadable products. A SKU matches whatever its letter case, so `TSHIRT-01` in the file updates the product `tshirt-01`, which keeps its SKU. |
 | **Customers** | Email address | The customer group code in the file must already exist. |
 | **Tax Rates** | Identifier | A row has a single zip code or a zip range. Without a range, the zip code is required, so use `*` for every postcode. The rate must be more than 0. See [Taxes](./taxes.md). |
 
@@ -119,6 +119,8 @@ When an import runs in the queue and some batches don't finish, the message says
 ### Come back to a running import
 
 You don't have to wait on the page. On **Settings >> Data Transfer >> Imports**, click **View Progress** or **Import** on the import's row to open its page again.
+
+From Bagisto 2.5.2, a finished import also sends a [notification](../getting-started/admin-panel.md#notifications), such as *Products import completed*, with the number of rows processed and skipped. Click it to open the import. It goes to admins whose role has the **Imports** permission.
 
 ## Edit or delete an import
 

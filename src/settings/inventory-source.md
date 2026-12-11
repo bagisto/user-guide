@@ -31,7 +31,7 @@ The message *Inventory Source Created Successfully* appears and the new source i
 | **Code** | A unique code for the source, such as `east_coast_warehouse`. Use at least two characters: start with a letter, then letters, numbers or underscores. |
 | **Name** | The name of the source, such as **East Coast Warehouse**. |
 | **Description** | Optional notes about the source. |
-| **Contact Information** | The contact person's **Name**, **Email** and **Contact Number**. The contact number can have only digits, with an optional `+` at the start. **Fax** is optional. When **Send a notification e-mail to the inventory source after creating a shipment** is on under [Configure >> Email >> Notifications](../configure/notifications.md), this **Email** gets an email for each shipment from the source. |
+| **Contact Information** | The contact person's **Name**, **Email** and **Contact Number**. The contact number can have digits with an optional `+` at the start, and spaces, dots, hyphens or brackets between them, such as `+1 (212) 555-0100`. **Fax** is optional. When **Send a notification e-mail to the inventory source after creating a shipment** is on under [Configure >> Email >> Notifications](../configure/notifications.md), this **Email** gets an email for each shipment from the source. |
 | **Source Address** | The full address of the source. Every address field is required. **State** is a list for countries that have one, and a text box for others. **Street** can be up to 60 characters of letters, numbers, spaces and `' - , ( )`; dots, slashes and `#` aren't accepted. **Postcode** is at least two letters, numbers, spaces or hyphens, and starts and ends with a letter or number. |
 | **Latitude** and **Longitude** | Optional map coordinates of the source, such as `40.7033` and `-74.0170`. Latitude is between -90 and 90, longitude between -180 and 180. |
 | **Priority** | An optional whole number shown in the grid to help you rank your sources. It doesn't change which source stock is sold or shipped from. If you leave it empty, `0` is saved. |
@@ -71,6 +71,8 @@ Virtual products aren't shipped. Their stock is taken when the order is invoiced
 ## Ship from a source
 
 When you [create a shipment](../orders/create-shipment.md), choose the **Source** the items ship from. Bagisto doesn't choose a source for you. The shipment form shows the **Qty. Available** at that source, and you enter the **Qty. To Ship**. It can't be more than the quantity left to ship or the stock at that source; otherwise *Qty. Invalid* appears when you save.
+
+For a product whose **Manage Stock** is off, the shipment form shows **Stock Not Managed**, and **Qty. Available** reads **Not Tracked**. The item can ship from any source, and no stock changes.
 
 ## Edit or delete an inventory source
 

@@ -57,8 +57,8 @@ When you type in the search box, the matches appear under it, grouped in tabs:
 
 - **Dark mode**: the moon icon switches the admin panel between light and dark. Your choice is remembered in this browser.
 - **Visit Shop**: the shop icon opens your storefront in a new tab.
-- **Notifications**: the bell shows new orders. See [Notifications](#notifications).
-- **Account menu**: your profile picture or initial. It shows the Bagisto version, **My Account** and **Logout**.
+- **Notifications**: the bell shows new orders, return requests, system problems and more, with a count of the ones you haven't read. See [Notifications](#notifications).
+- **Account menu**: your profile picture or initial. It shows the Bagisto version, **My Account**, **System Health** and **Logout**. **System Health** is shown only if your role has the **Configure** permission, with a red count when checks need attention. See [System Health](../configure/about.md#system-health).
 
 <ImagePopup src="/images/getting-started/admin-header-icons.png" alt="Right side of the admin header with the dark mode, Visit Shop, notifications and account icons" />
 
@@ -86,15 +86,28 @@ The sidebar lists the parts of the admin panel. Click an item to open it; its pa
 
 ### Notifications
 
-A notification is added when an order is placed, and updated when the order's status changes.
+Notifications tell you about things that need your attention. They are grouped by type:
 
-The bell is refreshed when you open or reload a page. If your developer has set up real-time notifications, it also updates on its own as orders come in or change.
+- **Orders**: a new order, a canceled order or a refund.
+- **Customers**: a new customer account.
+- **Reviews**: a new review waiting for approval.
+- **RMA Requests**: a new return request.
+- **GDPR Data Requests**: a new request to update or delete a customer's data.
+- **Imports**: an import that has finished.
+- **System**: a problem that stops part of the store from working, such as a stopped queue worker or scheduler, or email that isn't set up. Once the problem is fixed, the notification turns green and its title starts with **Resolved:**. See [System Health](../configure/about.md#system-health).
 
-1. Click the bell in the header. Up to five unread notifications are listed, each with the order's status.
-2. Click a notification to open the order. The notification is marked as read.
+You see only the notifications your [role](../settings/roles.md) allows, for example orders only with the **Orders** permission and system problems only with **Configure**. Each admin user has their own read and unread state, so reading a notification doesn't mark it as read for anyone else.
 
-- **Mark as Read** marks every notification as read.
-- **View All** opens the **Notifications** page, where you can show **All** notifications or only those for **Order Pending**, **Order Processing**, **Order Canceled**, **Order Completed** or **Order Closed** orders.
+The bell is refreshed when you open or reload a page. If your developer has set up real-time notifications, it also updates on its own as notifications come in.
+
+1. Click the bell in the header. Your six latest notifications are listed, with the unread ones in bold.
+2. Click a notification to open what it's about, such as the order. The notification is marked as read.
+
+- The dot at the end of a notification marks it as read, or as unread again.
+- **Mark all as read** marks every notification as read.
+- **View all notifications** opens the **Notifications** page. Choose **All**, **Unread** or a type, such as **Orders** or **System**, to filter the list, which is grouped by day. There, **Mark all as read** marks only the type you have chosen, or every notification under **All** and **Unread**.
+
+On Bagisto 2.5.0 and 2.5.1, notifications cover orders only, and the **Notifications** page filters them by order status.
 
 <ImagePopup src="/images/getting-started/admin-notifications.png" alt="Notifications menu listing new orders with the Mark as Read and View All links" />
 

@@ -26,6 +26,8 @@ The mail driver applies to the whole store.
 
 The SMTP settings start with the values from the server's environment file, so they may already be filled in. The **Mail** card on the [About](./about.md) screen shows which driver is in use.
 
+From Bagisto 2.5.2, the store tells you when email can't be sent: **Brevo (API)** without a **Brevo API Key**, **SMTP** without a **Host**, or, on a store running in the **Production** environment, a **Host** that points at the server itself, such as the default `127.0.0.1`. Admin users whose role has the **Configure** permission then get the *Email is not configured* notification, and the **Email** check on [System Health](./about.md#system-health) needs attention.
+
 ### These settings are currently inactive
 
 If the section shows *These settings are currently inactive.*, your server is set to send email another way and changes here have no effect. Ask whoever manages your server to set the store's mailer to `bagisto-dynamic-smtp` in its environment file.

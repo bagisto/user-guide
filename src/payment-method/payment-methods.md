@@ -87,10 +87,27 @@ Razorpay takes payments in Indian rupees. After clicking **Place Order**, shoppe
 | **Merchant Name** | Your business name, shown in the Razorpay payment window. Up to 200 characters. |
 | **Merchant Description** | A short description shown in the payment window. Up to 200 characters. |
 | **Client ID** and **Client Secret** | Your live API keys from Razorpay, used while **Sandbox** is off. |
+| **Webhook Signing Secret** | The signing secret of the webhook you add in your Razorpay dashboard, used while **Sandbox** is off. |
 | **Sandbox** | Uses the test keys below, so no real payments are taken. |
 | **Test Mode Client ID** and **Test Mode Client Secret** | Your test API keys from Razorpay, used while **Sandbox** is on. |
+| **Webhook Test Signing Secret** | The signing secret of the webhook you add for Razorpay's test mode, used while **Sandbox** is on. |
 
 Razorpay appears at checkout only while the client ID and secret for the current mode have a value: the test pair while **Sandbox** is on, the live pair while it's off.
+
+If Razorpay charges shoppers a convenience fee on top of the order, the payment is accepted and the order is recorded at the cart total, without the fee. Before Bagisto 2.5.3, such a payment was refused and no order was placed.
+
+### Set up the Razorpay webhook
+
+From Bagisto 2.5.3, Razorpay can tell your store when an order is paid, so the order is placed even when the shopper's browser never comes back to the store, as can happen in the in-app browsers of Facebook and Instagram.
+
+1. In your Razorpay dashboard, add a webhook at your store's address followed by `/razorpay/payment/webhook`, such as `https://example.com/razorpay/payment/webhook`.
+2. Have it send the `order.paid` event.
+3. Note the webhook's secret.
+4. In Bagisto, go to **Configure >> Sales >> Payment Methods**.
+5. In the **Razorpay** section, enter the secret in **Webhook Signing Secret**, or in **Webhook Test Signing Secret** for a webhook in Razorpay's test mode.
+6. Click **Save Configuration**.
+
+Until the secret for the current mode is entered, the store refuses these messages and places Razorpay orders only when the shopper returns to the store.
 
 ## PayU
 
@@ -134,7 +151,7 @@ PayPal shows PayPal's own payment buttons on the checkout page in place of **Pla
 
 ## PayPal Standard
 
-PayPal Standard sends shoppers to PayPal's website to pay, and brings them back to the store afterwards. The order is created as **Pending** when the shopper returns. It's invoiced and moves to **Processing** once PayPal confirms to the store a payment that matches the order total.
+PayPal Standard sends shoppers to PayPal's website to pay, and brings them back to the store afterwards. The order is created as **Pending** when the shopper returns. It's invoiced and moves to **Processing** once PayPal confirms to the store a payment that matches the order total. From Bagisto 2.5.1, if the shopper pays and doesn't come back to the store, PayPal's confirmation places the order itself, and a confirmation counts only when the payment went to the email address in **Business Account**.
 
 <ImagePopup src="/images/configure/payment-paypal-standard.png" alt="PayPal Standard section with Status and Sandbox switched on" />
 

@@ -58,6 +58,8 @@ While the cart is below the minimum, shoppers can't go to checkout or place the 
 
 The button appears only on orders placed by a registered customer, and only while the ordered products can still be bought. Booking products are left out and have to be booked again. In the admin panel, only users allowed to create orders see the button. Both switches apply to the whole store.
 
+While a switch is off, reorder is blocked there completely, even from a saved or typed link, which shows a "not found" page. On Bagisto 2.5.2 and earlier, switching it off only hides the button.
+
 ## Order creation
 
 **Max Retry Attempts** is how many times, in total, the store tries to create an order before it gives up, for example when two orders placed at the same moment get the same number. It applies at checkout and to orders you create in the admin panel.

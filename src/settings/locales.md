@@ -27,7 +27,7 @@ The message *Locale created successfully.* appears and the locale is added to th
 | **Code** | A unique code for the language, such as `ko` or `pt_BR`. Use at least two characters: start with a letter, then letters, numbers or underscores. You can't change the code later. |
 | **Name** | The name of the language. |
 | **Direction** | The direction the language is written in: **LTR** (left to right) or **RTL** (right to left). Choose one; the field is required. |
-| **Locale Logo** | An optional image for the language, such as a flag, shown beside the language in the storefront header's language menu. Use a PNG, JPEG, JPG or WEBP image. A size of 24 × 16 px is recommended. |
+| **Locale Logo** | An optional image for the language, such as a flag, shown beside the language in the storefront header's language menu. Use a PNG, JPEG, JPG, SVG or WEBP image. A size of 24 × 16 px is recommended. |
 
 ## Offer the locale on a channel
 

@@ -18,6 +18,8 @@ The related and up-sell products themselves are chosen on each product; see [Pro
 
 **Allow customers to directly buy products:** Shows a **Buy Now** button beside **Add To Cart** on the product page. Shoppers who click it go straight to checkout with that product. The button isn't shown while **Cart Page** is switched off under [Checkout](./checkout.md).
 
+From Bagisto 2.5.1, a Buy Now checkout holds only that product, and the rest of the shopper's cart is left as it was. The product is also added to their cart, so if they leave checkout without ordering, it's waiting there, and once the order is placed it's taken out of the cart again. On Bagisto 2.5.0, Buy Now empties the cart it starts from.
+
 ## Differences in Bagisto 2.4
 
 In Bagisto 2.4, **Allow customers to directly buy products** is in the [Storefront](./frontend.md) section.

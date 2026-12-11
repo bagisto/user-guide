@@ -192,11 +192,11 @@ The **Addresses** card lists the customer's saved addresses. The default one is 
 To add an address:
 
 1. Click **Create** on the **Addresses** card. The **Create Address** panel opens.
-2. Enter the **Company Name** and **Vat ID**, if the address has them.
+2. Enter the **Company Name** and **Tax ID (VAT, GSTIN, etc.)**, if the address has them.
 3. Enter the **First Name**, **Last Name**, **Email**, **Phone** and **Street Address**.
 4. Enter the **City** and **Post Code**.
 5. Choose the **Country**, then the **State**. The state is a list when the country has states,
-   and a text field otherwise.
+   and a text field otherwise. **Country** offers only the countries allowed on the customer's channel.
 6. Tick **Default Address** to make it the customer's default address.
 7. Click **Save Address**.
 
@@ -209,6 +209,7 @@ Each address also has:
 - **Set as Default**: make it the default address. It appears on addresses that aren't the
   default.
 
-The number of **Street Address** lines is set in [Address](../configure/address.md#information).
+The **Create Address** and **Edit Address** panels follow the customer's channel settings in [Address](../configure/address.md): the number of **Street Address** lines, which read **Street Address Line 1**, **Street Address Line 2** and so on when there's more than one, and the countries **Country** offers. Before Bagisto 2.5.2 they followed the default channel instead.
+
 Customers manage their own details and addresses on the storefront; see
 [Customer Account](./customer-account.md).

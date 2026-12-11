@@ -55,8 +55,8 @@ See [Email Settings](../configure/email-settings.md) and [Notifications](../conf
 
 ### 10. Ask for scheduled tasks and the queue worker
 
-Some work runs on a timetable or in the background, such as nightly catalog rule prices, campaigns and queued emails. Ask your developer or hosting provider to set up the scheduler and, if your store uses a queue, a queue worker.
-See [Scheduled Tasks](./scheduled-tasks.md).
+Some work runs on a timetable or in the background, such as nightly catalog rule prices, campaigns and queued emails. Ask your developer or hosting provider to set up the scheduler and, if your store uses a queue, a queue worker. Then open **Configure >> About >> System Health** to check that they, and the store's email, are working.
+See [Scheduled Tasks](./scheduled-tasks.md) and [System Health](../configure/about.md#system-health).
 
 ### 11. Place a test order
 

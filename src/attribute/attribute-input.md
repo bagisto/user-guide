@@ -28,6 +28,8 @@ file's name. Point at the tile to show its icons: **Replace** picks another file
 downloads the saved file, and **Delete** removes it. **Delete** isn't offered while the
 attribute's **Is Required** is on. Changes are kept when you save the product.
 
+An **Image** tile refuses any other file type as soon as you pick it, and names the types it takes. A file larger than your server accepts is refused the same way.
+
 ## Settings each type supports
 
 Some settings can be used only with certain types. For other types they're hidden, greyed

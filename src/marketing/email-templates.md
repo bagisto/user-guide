@@ -32,3 +32,5 @@ The **Email Templates** list shows each template's **ID**, **Name** and **Status
 <ImagePopup src="/images/marketing/email-templates.png" alt="The Email Templates list with an active Autumn Newsletter template" />
 
 The email's subject line isn't part of the template. You set it on the [campaign](campaigns.md). The sender name and address come from [Email Settings](../configure/email-settings.md).
+
+From Bagisto 2.5.3, an **Unsubscribe** link is added at the foot of every campaign email, so the template doesn't need one of its own. See [The unsubscribe link](campaigns.md#the-unsubscribe-link).

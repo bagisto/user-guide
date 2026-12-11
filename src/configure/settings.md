@@ -15,10 +15,10 @@ Both settings apply to every channel. Customer groups are described in [Customer
 
 ## Email verification
 
-While **Allow Email Verification** is on, a new customer receives an email with a verification link and can't sign in until they open it. Until then, signing in shows *Verify your email account first.* It is off by default and applies to every channel.
+While **Enable Email Verification** is on, a new customer receives an email with a verification link and can't sign in until they open it. Until then, signing in shows *Verify your email account first.* It is off by default and applies to every channel.
 
 1. Go to **Configure >> Customer >> Settings**.
-2. In **Email Verification**, switch **Allow Email Verification** on or off.
+2. In **Email Verification**, switch **Enable Email Verification** on or off.
 3. Click **Save Configuration**.
 
 With verification on, the welcome email set under [Notifications](./notifications.md) is sent after the customer verifies their address, instead of straight after they sign up.

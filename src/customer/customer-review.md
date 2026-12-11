@@ -22,6 +22,8 @@ nothing appears on the storefront until you've approved it under **Customers >> 
 
 The shopper sees *Review submitted successfully.*, and the review is held as **Pending**.
 
+From Bagisto 2.5.2, each new review also appears in the admin panel's [notifications](../getting-started/admin-panel.md#notifications) as *New review awaiting approval*, for admins whose role can see reviews.
+
 Signed-in customers can write reviews while **Allow Customer Review** is on. While **Allow Guest
 Review** is also on, shoppers who aren't signed in can write them too, and they enter their
 **Name** with the review. Both settings are described in [Review](../configure/review.md), along

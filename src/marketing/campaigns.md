@@ -41,18 +41,24 @@ Who receives the email depends on the **Customer Group**:
 | Customer Group | Who receives the email |
 |---|---|
 | **General**, **Wholesale** or another customer group | Customers in that group whose account has the newsletter option switched on |
-| **Guest** | People on the **Newsletter Subscriptions** list whose entry isn't linked to a customer account |
+| **Guest** | People on the **Newsletter Subscriptions** list whose entry isn't linked to a customer account and has **Subscribed** set to **True** |
 | **General**, **Wholesale** or another customer group, with the **Birthday** event | Customers in that group whose account has the newsletter option switched on and whose birthday is today |
 
 Someone who subscribed in the storefront footer while signed out counts as a guest until they create an account with that email address. The emails are queued and sent in the background, so a long list can take a while to deliver.
 
-::: warning Check the list before a Guest campaign
-Before a **Guest** campaign's event date, open **Marketing >> Communications >> Newsletter Subscriptions** and delete the entries of people who asked to unsubscribe, rather than only setting **Subscribed** to **False**.
+::: warning Before Bagisto 2.5.3, check the list before a Guest campaign
+Earlier releases send a **Guest** campaign to every entry that isn't linked to a customer account, even one with **Subscribed** set to **False**. On those releases, open **Marketing >> Communications >> Newsletter Subscriptions** before the event date and delete the entries of people who asked to unsubscribe.
 :::
 
 ::: tip There's no test send
 To try a campaign, use an event dated today and a customer group that holds only your own test account.
 :::
+
+## The unsubscribe link
+
+From Bagisto 2.5.3, every campaign email ends with an **Unsubscribe** link, which mail apps that offer their own unsubscribe button also use. Clicking it removes the email address from **Newsletter Subscriptions** and clears the newsletter option on every customer account with that address, so no campaign reaches it again, whichever customer group the campaign is for. The shopper lands on the storefront home page with *You have successfully unsubscribed to our newsletter.*, or *This unsubscribe link is no longer valid.* when the address has already been removed.
+
+To give every recipient a link that works, sending a campaign adds each customer it goes to who isn't on the **Newsletter Subscriptions** list yet to that list.
 
 ## Manage campaigns
 

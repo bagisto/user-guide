@@ -41,11 +41,11 @@ The **Groups** panel has three columns:
 
 - **Main Column**: the groups shown in the wide main column of the product edit screen.
 - **Right Side Column**: the groups shown in the narrow column on the right.
-- **Unassigned Attributes**: the attributes that aren't in this family.
+- **Unassigned Attributes**: the attributes that aren't in this family. Type in its search box to find one by name.
 
 Each group becomes a section of the product edit screen, titled with the group's name, and
 each attribute in the group becomes a field, in the order shown here. System groups and
-system attributes come with every store, and their icons carry a small mark.
+system attributes come with every store, and their icons carry a small mark. Each column and group shows how many groups or attributes it holds, and an empty group reads **Drag attributes here**.
 
 ### Arrange groups and attributes
 
@@ -61,21 +61,34 @@ Your changes are kept only when you click **Save Attribute Family**.
 
 1. Click **Add Group**. The **Add New Group** dialog opens.
 2. Enter the **Code**. It must be different from the codes of the family's other groups.
-3. Enter the **Name**, the title of the section on the product edit screen.
+3. Enter the **Name**, the title of the section on the product edit screen. It must be different from the names of the family's other groups.
 4. Choose the **Column**: **Main Column** or **Right Side Column**.
+5. Under **Name in Each Locale**, enter the group's name in each language you want it translated into. Leave a locale empty to use the **Name**.
 
    <ImagePopup src="/images/attribute/family-add-group.png" alt="Add New Group dialog for a Care Instructions group in the Main Column" />
 
-5. Click **Add Group**. The group is added at the bottom of the column.
-6. Drag attributes into the group.
-7. Click **Save Attribute Family**.
+6. Click **Add Group**. The group is added at the bottom of the column.
+7. Drag attributes into the group.
+8. Click **Save Attribute Family**.
 
 ### Rename a group
 
-1. Click the group's name to select it.
-2. Click the name again. It turns into a text box.
-3. Type the new name.
+1. Click the pencil next to the group's name, or click the name of a selected group again. The name turns into a text box.
+2. Type the new name.
+3. Press **Enter**.
 4. Click **Save Attribute Family**.
+
+This changes the **Name**. If the group also has a name for the language the admin panel is shown in, the product edit screen keeps showing that one, so change it too. See [Name a group in each locale](#name-a-group-in-each-locale).
+
+### Name a group in each locale
+
+From Bagisto 2.5.2, the product edit screen titles each section with the group's name in the language the admin panel is shown in, and uses the **Name** for a language left empty. When a store upgrades from an earlier release, each existing group's name is copied into every locale.
+
+1. Click the group's name to select it.
+2. Click **Edit Group**. The **Edit Group** dialog opens with the group's **Name** and **Name in Each Locale**.
+3. Under **Name in Each Locale**, enter the group's name for each language.
+4. Click **Save Group**.
+5. Click **Save Attribute Family**.
 
 ### Remove an attribute
 
@@ -94,8 +107,9 @@ the field returns with its values.
 ### Delete a group
 
 1. Click the group's name to select it.
-2. Click **Delete Group**, and confirm if you're asked to.
-3. Click **Save Attribute Family**.
+2. Click **Delete Group**.
+3. Confirm the deletion.
+4. Click **Save Attribute Family**.
 
 A group that holds system attributes can't be deleted, and **This group contains system
 attributes. First move system attributes to another group and try again.** appears. Move

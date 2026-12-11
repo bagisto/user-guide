@@ -13,13 +13,15 @@ Before you start:
 
 1. Go to **Sales >> Orders**.
 2. Click **Create Order**. The **Select Customer** panel opens.
-3. In **Search by email or name**, type at least two letters of the customer's name or email.
+3. In **Search by email or name**, type at least two letters of the customer's name or email. Each match shows the customer's name and email, and the channel they belong to.
 
    <ImagePopup src="/images/orders/select-customer.png" alt="Select Customer panel with a matching customer listed" />
 
 4. Click the customer. The **Create Order for** page opens with the customer's name.
 
 Starting an order doesn't change the customer's own cart on the storefront.
+
+The order is made on the customer's channel. The products you can add, the countries you can choose and the number of street address lines all follow that channel's settings.
 
 ### Create a customer for the order
 
@@ -36,17 +38,17 @@ If no customer matches, the panel shows **No customers found**.
 The steps of the order are on the left. On the right, the customer's own **Cart Items**, **Wishlist Items**, **Compare Items** and **Recent Order Items** are listed, each with **Add to Cart**, so you can add a product the customer already chose.
 
 1. In **Cart Items** on the left, click **Add Product**. The **Search Products** panel opens.
-2. Search for the product by name. Each result shows its SKU and, except for booking products, how many are available.
-3. Enter the **Qty**.
+2. Search for the product by name. Only products available in the customer's channel are found. Each result shows its SKU and, except for booking products, how many are available.
+3. Enter the **Qty**. Downloadable and grouped products have no **Qty** here.
 4. Click **Add To Cart**.
 5. If the product needs options chosen, such as a configurable, bundle, downloadable or booking product, the **Configuration** panel opens. Choose the options.
 6. Click **Add to Cart**.
 
    <ImagePopup src="/images/orders/create-order-cart.png" alt="Create Order page with a product in Cart Items and the customer's cart, wishlist, compare and recent order panels" />
 
-For a booking product, the **Configuration** panel asks for the date and slot, or the dates for a rental, and the **Quantity**.
+For a booking product, the **Configuration** panel asks for the date and slot, or the dates for a rental, and the **Quantity**. For a bundle product, an option that isn't required can be left on **None**.
 
-The product is listed in **Cart Items** with its SKU, its price per unit and quantity, and **See Details** for the options you chose. Use the **-** and **+** buttons to change the quantity. To take a product out, click **Delete**.
+The product is listed in **Cart Items** with its SKU, its price per unit and quantity, and **See Details** for the options you chose. Use the **-** and **+** buttons to change the quantity; a downloadable product doesn't have them. To take a product out, click **Delete**.
 
 ## Choose the addresses
 
@@ -62,9 +64,11 @@ The **Address** step appears once the cart has a product.
 ### Add a new address
 
 1. Under **Billing Address** or **Shipping Address**, click **Add Address**.
-2. Fill in **Company Name**, **Vat ID**, **First Name**, **Last Name**, **Email**, **Street Address**, **Country**, **State**, **City**, **Zip/Postcode** and **Phone**.
+2. Fill in **Company Name**, **Tax ID (VAT, GSTIN, etc.)**, **First Name**, **Last Name**, **Email**, **Street Address**, **Country**, **State**, **City**, **Zip/Postcode** and **Phone**.
 3. To keep the address on the customer's account, tick **Save this to address book**.
 4. Click **Save**.
+
+**Street Address** has as many lines as **Lines in a Street Address** sets for the customer's channel. From Bagisto 2.5.2, **Country** lists only the **Allowed Countries** set for that channel, or every country when none are set. Both are in [Address](../configure/address.md).
 
 To change an address, click **Edit Address**. If you change an address after choosing shipping or payment, an **Address updated** notice asks you to click **Proceed** again, so the rates and totals are worked out for the new address.
 
@@ -102,6 +106,8 @@ The order page opens. The order starts as **Pending**, the customer receives the
 ## Reorder
 
 To place an existing order again, open it and click **Reorder**. The **Create Order for** page opens with the same products in the cart. See [Actions on an order](orders.md#actions-on-an-order).
+
+While **Admin Reorder** is off in [Order Settings](../configure/orders-settings.md#allow-reorder), the button is hidden and a saved reorder link doesn't open either.
 
 ## Settings that affect admin orders
 

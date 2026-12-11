@@ -18,7 +18,7 @@ The header offer is a short promotional line with a link, shown in the top bar o
 
 ## Copyright content
 
-The copyright line is shown at the bottom of the storefront footer. It is saved per language, so choose the language at the top of the screen before you enter it, and repeat for each language your storefront offers.
+The copyright line is shown at the bottom of the storefront footer. It is saved per channel and per language, so choose the channel and language at the top of the screen before you enter it, and repeat for each channel and language your storefront offers.
 
 1. Go to **Configure >> General >> Content**.
 2. In **Copyright Content**, enter the text, such as `© 2026 Example Store. All rights reserved.`

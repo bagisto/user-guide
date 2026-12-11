@@ -92,10 +92,10 @@ new tab.
 ### Add or remove a variant
 
 - **Add Variant** opens a dialog with a list for each configurable attribute. Choose the
-  values and click **Add**. A combination that already exists isn't added twice.
+  values and click **Add**. A combination that already exists isn't added twice, and **This variant already exists** appears.
 - **Delete** on a variant's row removes the variant.
 
-Click **Save Product** to keep the change.
+Click **Save Product** to keep the change. A new variant's SKU is made from the product's SKU and its values, and the SKU you give it with **Edit** before saving is the one it keeps. On Bagisto 2.5.2 and earlier, saving two or more new variants at once, or a variant removed and added back in the same save, fails with an error, so save after each new variant there.
 
 <ImagePopup src="/images/configurable-product/add-variant.png" alt="Add Variant dialog with a list for each configurable attribute" />
 

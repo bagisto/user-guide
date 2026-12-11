@@ -43,6 +43,8 @@ The title shows the order number, such as **Order #12**, with the order's status
 
 If the order contains booking products that customers aren't allowed to cancel, a **Non-Cancellable Booking Items** notice appears. You can still cancel those items as an admin.
 
+From Bagisto 2.5.3, customers can leave a note at checkout, such as delivery instructions, while **Order Note** is on for the channel in [Checkout](../configure/checkout.md#shopping-cart). The note is shown in an **Order Note** box above the order items, and in the new order email sent to the admin.
+
 ### Order items and totals
 
 **Order Items** lists each product with its price per unit and quantity, its options, its **SKU**, and how many units are **Ordered**, **Invoiced**, **Shipped**, **Refunded** and **Canceled**. On the right of each product are its **Price**, **Tax**, **Discount** (when the order has one) and **Sub Total**. Whether prices include tax follows the display settings in [Taxes](../configure/taxes.md).
@@ -58,7 +60,7 @@ Below the products are the order totals:
 | **Grand Total** | What the customer pays for the order. |
 | **Total Paid** | The amount invoiced so far. |
 | **Total Refund** | The amount refunded so far. |
-| **Total Due** | The grand total minus the amount invoiced. A canceled order shows 0. |
+| **Total Due** | The grand total minus the amount invoiced and the price of any canceled quantities. A canceled order shows 0. |
 
 ### Comments
 
@@ -136,7 +138,7 @@ Bagisto works out the status again each time you invoice, ship, refund or cancel
 | You ship part or all of the order. | **Processing** or **Completed**, or **Pending Payment** if an invoice is still **Pending** |
 | Everything that wasn't canceled or refunded is invoiced and shipped, and no invoice is **Pending**. | **Completed** |
 | You refund part of the order. | Usually stays **Processing** or **Completed**. If you refund everything that hasn't shipped and the rest is shipped, the order becomes **Completed**. |
-| The payments you record for a **Pending** invoice in [Transactions](transactions.md) reach its total. | **Processing**, or **Completed** once the order has a shipment. Check the order's status afterwards, especially when only part of it is shipped. |
+| The payments you record for a **Pending** invoice in [Transactions](transactions.md) reach its total. | **Completed** if everything that wasn't canceled or refunded is invoiced and shipped, otherwise **Processing**. |
 | Everything is refunded, or refunded and canceled. | **Closed** |
 | You cancel an order before anything is invoiced. | **Canceled** |
 | You cancel an order after invoicing part of it. | The invoiced part carries on: **Processing**, **Completed** or **Closed** |

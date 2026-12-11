@@ -197,15 +197,17 @@ is 560 × 609 pixels. The empty tiles are labelled **Front**, **Next**, **Zoom**
   that opens, enter the **Alt Text** and **File Name**, or upload a new file under
   **Replace Image**.
 
+A file in another format, or larger than your server accepts, is refused as soon as you pick it, with a message under the images.
+
 When image generation is set up, the **Magic AI** button next to **Add Image** creates
 product images from a description. See
 [Generate Product Images](../generative-ai/generate-images.md).
 
 ### Videos
 
-Click **Add Video** to upload videos, such as MP4 or WebM files. Drag the videos to reorder
+Click **Add Video** to upload videos in MP4, MOV or WebM format. Drag the videos to reorder
 them. The largest video you can upload is set by **Allowed File Upload Size** in the
-[Attribute](../configure/attribute.md) configuration.
+[Attribute](../configure/attribute.md) configuration, or by your server's own limit if that is lower, and the section shows it. A video in another format, or over the limit, is refused as soon as you pick it.
 
 <ImagePopup src="/images/products/products-images-videos.png" alt="Images and Videos sections of the edit screen" />
 
@@ -243,7 +245,7 @@ To remove a product from a section, click **Delete** on its row.
 The number of related, up-sell and cross-sell products shoppers see is set in
 [Product View Page](../configure/product-view-page.md) and
 [Cart View Page](../configure/cart-view-page.md). Cross-sell products appear only while
-**Cross sell Products** is on in [Checkout](../configure/checkout.md#shopping-cart).
+**Cross-Sell Products** is on in [Checkout](../configure/checkout.md#shopping-cart).
 
 ### Price
 
@@ -278,7 +280,7 @@ don't have this section; each variant of a configurable product has its own weig
 | **Featured** | Marks the product as featured. Product carousels can be set to show only featured products. |
 | **Visible Individually** | Gives the product its own page and lists it in categories and search. Switch it off for products you only sell as part of another product. |
 | **Status** | Switch it on to sell the product. A disabled product doesn't appear on the storefront. |
-| **Guest Checkout** | Lets shoppers who aren't signed in buy the product. It only works when **Allow guest checkout** is on in [Checkout](../configure/checkout.md). If any product in the cart has it off, the shopper must sign in to check out. |
+| **Guest Checkout** | Lets shoppers who aren't signed in buy the product. It only works when **Allow Guest Checkout** is on in [Checkout](../configure/checkout.md). If any product in the cart has it off, the shopper must sign in to check out. |
 
 <ImagePopup src="/images/products/products-shipping-settings.png" alt="Shipping and Settings sections of the edit screen" />
 

@@ -12,7 +12,7 @@
 
 <ImagePopup src="/images/configure/configuration-index.png" alt="Configuration page with the General, Magic AI and Sales groups of tiles" />
 
-Click **Back** to return to the tiles without saving. Two screens have no **Save Configuration** button: **Cache Management >> General**, whose buttons act straight away, and **About**, which only shows information.
+Click **Back** to return to the tiles without saving. Three screens have no **Save Configuration** button: **Cache Management >> General**, whose buttons act straight away, and the two **About** screens, **General** and **System Health**, which only show information.
 
 ## Find a setting
 
@@ -55,13 +55,13 @@ The groups appear on the **Configuration** page in this order.
 | **General** | [General](./general.md), [Content](./content.md), [Design](./design.md), [Exchange Rates](./exchange-rates-configurations.md), [Sitemap](./sitemap.md), [GDPR](./gdpr.md) | The weight unit and breadcrumbs, the header offer, footer text, speculation rules and custom scripts, the admin logo and category menu, automatic exchange rates, sitemap limits and privacy consent. |
 | **Magic AI** | [Generative AI (Magic AI)](./magic-ai.md) | Switching generative AI on, provider API keys, and the AI features of the admin panel and the storefront. |
 | **Sales** | [Shipping Settings](./shipping.md), [Shipping Methods](../shipping-method/shipping-methods.md), [Payment Methods](../payment-method/payment-methods.md), [Checkout](./checkout.md), [Order Settings](./orders-settings.md), [Invoice Settings](./invoice-settings.md), [Taxes](./taxes.md), [RMA](./rma.md), [EU Withdrawals](./eu-withdrawals.md) | Where you ship from, the shipping and payment methods, the cart and checkout, order and invoice numbers, tax calculation, returns and EU withdrawals. |
-| **Catalog** | [Products](./configurable-choices.md), [Inventory](./back-orders.md), [Rich Snippets](./rich-snippets.md) | Product listings and pages, reviews, sharing, upload limits, price disclosure, back orders and structured data for search engines. |
-| **Customer** | [Customer Settings](./settings.md), [Address](./address.md), [Google Captcha](./google-captcha.md) | New accounts, email verification, sign-in, social login, the wishlist and newsletter, address forms and bot protection. |
+| **Catalog** | [Products](./configurable-choices.md), [Inventory](./back-orders.md), [Rich Snippets](./rich-snippets.md) | Product listings, category and product pages, reviews, sharing, upload limits, price disclosure, back orders and structured data for search engines. |
+| **Customer** | [Customer Settings](./settings.md), [Address](./address.md), [Google Captcha](./google-captcha.md) | New accounts, email verification, sign-in, social login, the wishlist and newsletter, address forms, the countries customers can choose, and bot protection. |
 | **Email** | [Email Settings](./email-settings.md), [Notifications](./notifications.md) | How email is sent, the sender addresses and which emails go out. |
 | **Search Engines** | [Search Engines](./search-engines.md) | Whether product search runs on the database or on Elasticsearch, and the Elasticsearch connection. |
-| **File Management** | [File Management](./file-management.md) | Where uploaded files are stored: on the server, in Amazon S3 or in Cloudflare R2. |
+| **File Management** | [File Management](./file-management.md) | Where uploaded files are stored: on the server, in Amazon S3 or in Cloudflare R2, and copying files already uploaded onto Amazon S3 or Cloudflare R2. |
 | **Cache Management** | [Cache Management](./cache-management.md) | Clearing and rebuilding caches, and the storefront's full page cache. |
-| **About** | [About](./about.md) | The versions and services your store runs on. |
+| **About** | [About](./about.md) | The versions and services your store runs on, and a health check of the services it needs. |
 
 ## Differences in Bagisto 2.4
 

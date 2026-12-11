@@ -8,7 +8,7 @@ This guide is for merchants and store administrators. It shows you how to set up
 
 - **Sell any kind of product** – simple, configurable, virtual, downloadable, grouped, bundle and booking products, organized with categories, attributes and attribute families.
 - **Run several storefronts from one admin panel** – each channel has its own domain, theme, root category, languages and currencies.
-- **Sell internationally** – 22 languages with right-to-left support, multiple currencies and exchange rates.
+- **Sell internationally** – 23 languages with right-to-left support, multiple currencies and exchange rates.
 - **Manage stock across locations** – track inventory across warehouses and stores.
 - **Handle every order** – invoices, shipments, refunds, returns (RMA) and EU withdrawal requests.
 - **Take payments and ship** – online payments with Stripe, PayPal, Razorpay, PayU, PhonePe or PayGlocal, cash on delivery and money transfer, with flat rate and free shipping.

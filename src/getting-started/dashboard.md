@@ -46,11 +46,11 @@ To follow up on unpaid invoices, see [Create Invoice](../orders/create-invoice.m
 
 **Today’s Sales**, **Today’s Orders** and **Today’s Customers** show today's figures so far, compared with the whole of yesterday.
 
-Below them, every order placed today is listed with the date and time it was placed, its status, total, payment method and channel, the customer's name and email, the billing city and country, and pictures of up to three items with a tile counting the rest. Click the arrow on an order to open it.
+Below them, every order placed today is listed with its order number, the date and time it was placed, its status, total, payment method and channel, the customer's name and email, the billing city and country, and pictures of up to three items with a tile counting the rest. Click the arrow on an order to open it.
 
 ## Stock Threshold
 
-**Stock Threshold** lists the five products with the least stock, lowest first, with each product's picture, name, SKU, price and quantity. Stock is counted per inventory source, so a product kept at two sources can appear twice.
+**Stock Threshold** lists the five products with the least stock, lowest first, with each product's picture, name, SKU, inventory source, price and quantity. Stock is counted per inventory source, so a product kept at two sources can appear twice, once for each source. Products with **Manage Stock** switched off aren't listed. On Bagisto 2.5.2 and earlier, the rows don't name the source, and products that don't manage their stock can appear.
 
 <ImagePopup src="/images/getting-started/dashboard-stock-threshold.png" alt="Stock Threshold card listing five products with their SKU, price and stock" />
 

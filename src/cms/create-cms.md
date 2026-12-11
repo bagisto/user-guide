@@ -4,7 +4,7 @@ CMS pages are the content pages of your storefront, such as About Us, your shipp
 
 ## The pages list
 
-Go to **CMS** to see your pages. The **Pages** list shows each page's **ID**, **Page Title** and **URL Key**, with icons to view the page on the storefront, edit it and delete it. Click **Export** to download the list as **CSV**, **XLS** or **XLSX**.
+Go to **CMS** to see your pages. The **Pages** list shows each page's **ID**, **Channel**, **Page Title** and **URL Key**, with icons to view the page on the storefront, edit it and delete it. Click **Export** to download the list as **CSV**, **XLS** or **XLSX**.
 
 <ImagePopup src="/images/cms/pages.png" alt="The CMS Pages list with the ten pages a new store includes" />
 
@@ -29,15 +29,19 @@ You see "CMS created successfully." **Content**, **URL Key**, **Title** and at l
 
 | Setting | What it does |
 |---|---|
-| **Content** | The body of the page. Only basic formatting is kept: headings, text styles, links, lists, images and tables. Scripts, embedded videos, frames, forms and most inline styles are removed when you save. Once Magic AI and text generation are switched on, the editor's **Magic AI** button can [draft the content for you](../generative-ai/generate-content.md). |
+| **Content** | The body of the page. Only basic formatting is kept: headings, text styles, links, lists, images and tables. Scripts, embedded videos, frames, forms and some inline styles are removed when you save. The storefront shows what's kept as the editor does, including lists, tables, floated images and links that open in a new tab; before Bagisto 2.5.2 much of this formatting was lost on the storefront. Once Magic AI and text generation are switched on, the editor's **Magic AI** button can [draft the content for you](../generative-ai/generate-content.md). |
 | **Meta Title** | The page title search engines show |
-| **URL Key** | The last part of the page's address, after `/page/`. For example, `size-guide` opens at `/page/size-guide`. Use letters and numbers separated by single hyphens, with no spaces. Each URL key must be unique. |
+| **URL Key** | The last part of the page's address, after `/page/`. For example, `size-guide` opens at `/page/size-guide`. Use letters and numbers separated by single hyphens, with no spaces. Another page on one of the same channels can't use the same URL key. |
 | **Meta Keywords** | Keywords for search engines |
 | **Meta Description** | The short description search engines show under the title |
 | **Title** | The page's title. It's labelled **Page Title** when you edit the page. |
 | **Channels** | The channels that show the page |
 
 The **SEO** section previews how the page may look in search results, with the **Meta Title**, the page address and the **Meta Description**.
+
+### Pages on different channels can share a URL key
+
+From Bagisto 2.5.3, a URL key has to be unique only among the channels a page is shown on. Each channel can have its own page at the same address, such as a separate `/page/shipping-policy` for each country's store. When another page on one of the same channels already uses the URL key, saving shows *The URL Key has already been taken.* On earlier releases, a URL key must be unique across the whole store.
 
 ## Edit a page in each language
 

@@ -15,7 +15,7 @@ The **Logo Image** replaces the Bagisto logo in the admin panel header, on the a
 
 <ImagePopup src="/images/configure/design-settings.png" alt="Design screen with the Admin Logo and Menu Category View sections" />
 
-The file types each field accepts are listed under its **Add Image** button: BMP, JPEG, JPG, PNG, WEBP or SVG for the logo, and ICO as well for the favicon. To change or remove an image later, point to it and use its **Replace** or **Delete** icon; the change applies when you save. The storefront's own logo and favicon are set per channel under [Channels](../settings/channels.md).
+The file types each field accepts are listed under its **Add Image** button: BMP, JPEG, JPG, PNG, WEBP or SVG for the logo, and ICO as well for the favicon. To change, save a copy of or remove an image later, point to it and use its **Replace**, **Download** or **Delete** icon; a replacement or removal applies when you save. The storefront's own logo and favicon are set per channel under [Channels](../settings/channels.md).
 
 ## Menu category view
 
