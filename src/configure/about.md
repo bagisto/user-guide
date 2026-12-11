@@ -39,6 +39,8 @@ The top of the screen sums up the result, such as *Everything the store needs is
 - **Working**: the check passed.
 - **Not in use**: your store doesn't use the service, so there is nothing to check.
 
+<ImagePopup src="/images/configure/about-system-health.png" alt="System Health screen with its summary and the check cards grouped by state" />
+
 | Check | What it looks at |
 |---|---|
 | **Queue worker** | Processes emails, imports and indexing in the background. Not in use when the store doesn't use a queue. |

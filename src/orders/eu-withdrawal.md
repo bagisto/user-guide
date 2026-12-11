@@ -33,9 +33,10 @@ Once a withdrawal exists, the button on the order reads **View your withdrawal**
 2. Click **Withdraw from a Contract**. The **Withdraw from Your Contract** page opens.
 3. Enter the **Order number** and the **Email address** used at checkout.
 4. Click **Send me the withdrawal link**.
-5. Open the email **Your withdrawal link** and click **Open the withdrawal form**.
-6. Enter a **Reason**, if wanted, up to 5,000 characters.
-7. Click **Submit withdrawal**.
+5. Open the email **Your withdrawal link**.
+6. Click **Open the withdrawal form**.
+7. Enter a **Reason**, if wanted, up to 5,000 characters.
+8. Click **Submit withdrawal**.
 
 - The page shows the same notice whether or not an order matches, so it can't be used to find out order numbers.
 - Only guest orders placed on the same channel match. Customers with an account sign in and withdraw from their order page.

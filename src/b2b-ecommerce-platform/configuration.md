@@ -2,7 +2,7 @@
 
 Before companies can use any B2B feature, the B2B Suite must be enabled and configured from the admin panel. All B2B settings are grouped together so you can control company onboarding, quotations, company credit and email notifications from a single place.
 
-Navigate to **Admin Panel → Configure → B2B Suite**.
+Navigate to **Admin Panel >> Configure >> B2B Suite**.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/1-configuration.png" alt="B2B Suite Configuration" />
 
@@ -73,7 +73,7 @@ The suite sends transactional emails throughout the B2B lifecycle. Each notifica
 
 ## Pay By Credit Payment Method
 
-The **Pay By Credit** payment method is configured under **Admin Panel → Configure → Sales → Payment Methods → Pay By Credit**. It is shown at checkout only to companies that have an active credit account.
+The **Pay By Credit** payment method is configured under **Admin Panel >> Configure >> Sales >> Payment Methods >> Pay By Credit**. It is shown at checkout only to companies that have an active credit account.
 
 **1) Status –** Enable or disable the payment method.
 

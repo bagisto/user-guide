@@ -52,7 +52,7 @@ Below them, every order placed today is listed with its order number, the date a
 
 **Stock Threshold** lists the five products with the least stock, lowest first, with each product's picture, name, SKU, inventory source, price and quantity. Stock is counted per inventory source, so a product kept at two sources can appear twice, once for each source. Products with **Manage Stock** switched off aren't listed. On Bagisto 2.5.2 and earlier, the rows don't name the source, and products that don't manage their stock can appear.
 
-<ImagePopup src="/images/getting-started/dashboard-stock-threshold.png" alt="Stock Threshold card listing five products with their SKU, price and stock" />
+<ImagePopup src="/images/getting-started/dashboard-stock-threshold.png" alt="Stock Threshold card listing five products with their SKU, inventory source, price and stock" />
 
 The quantity is green when it's above the **Out-of-Stock Threshold** set under [Configure >> Catalog >> Inventory](../configure/back-orders.md), and red when it's at or below it. Click the arrow on a product to edit it and add stock.
 

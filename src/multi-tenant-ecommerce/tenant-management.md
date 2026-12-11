@@ -16,7 +16,7 @@ The tenant must enter the **Authentication Credentials**, such as:
 - **Password**
 - **Confirm Password**
 
-Then, click on the **Continue** button.
+Click **Continue**.
 
 <ImagePopup src="/images/multi-tenant-ecommerce/1-registration-tenant.png" alt="Tenant Registration Step 1" />
 
@@ -26,7 +26,7 @@ The tenant must enter their **Personal Details**, such as:
 - **Last Name**
 - **Phone Number**
 
-Then, click on **Continue**.
+Click **Continue**.
 
 <ImagePopup src="/images/multi-tenant-ecommerce/2-registration-tenant.png" alt="Tenant Registration Step 2" />
 
@@ -53,7 +53,7 @@ As shown in the image below, the panel provides a **Bagisto-like backend** where
 
 ## Order Management
 
-Tenants can easily handle their orders from the admin panel, as shown in the image below.
+Tenants can handle their orders from the admin panel, as shown in the image below.
 
 <ImagePopup src="/images/multi-tenant-ecommerce/6-order.png" alt="Order Management" />
 

@@ -29,18 +29,21 @@ Go to **Settings >> Channels** to see every channel with its **ID**, **Code**, *
 
    <ImagePopup src="/images/settings/create-channel.png" alt="Create Channel page with the General section filled in for an Outlet Store channel" />
 
-7. In the right-hand **Currencies and Locales** panel, select the **Locales** and choose the **Default Locale**.
-8. Select the **Currencies** and choose the **Default Currency**.
-9. In **Design**, choose the **Theme**, and upload a **Logo** and a **Favicon**.
+7. In the right-hand **Currencies and Locales** panel, select the **Locales**.
+8. Choose the **Default Locale**.
+9. Select the **Currencies**.
+10. Choose the **Default Currency**.
+11. In **Design**, choose the **Theme**.
+12. Upload a **Logo** and a **Favicon**.
 
-   <ImagePopup src="/images/settings/create-channel-design.png" alt="Design section with the Theme, Logo and Favicon fields" />
+    <ImagePopup src="/images/settings/create-channel-design.png" alt="Design section with the Theme, Logo and Favicon fields" />
 
-10. In **Home page SEO**, enter the **Meta title**, **Meta keywords** and **Meta description**.
+13. In **Home page SEO**, enter the **Meta title**, **Meta keywords** and **Meta description**.
 
     <ImagePopup src="/images/settings/create-channel-seo.png" alt="Home page SEO section with a search result preview" />
 
-11. Optionally, set up [maintenance mode](#maintenance-mode) in the right-hand **Settings** panel.
-12. Click **Save Channel**.
+14. Optionally, set up [maintenance mode](#maintenance-mode) in the right-hand **Settings** panel.
+15. Click **Save Channel**.
 
 You return to **Channels**, where the message *Channel created successfully.* appears and the new channel is listed.
 

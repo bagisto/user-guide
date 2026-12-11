@@ -6,7 +6,7 @@ It helps save time during bulk or repeat purchases by simplifying the product se
 
 ## Steps to Use Quick Order
 
-**Step: 1** Go to **My Account → Profile → Quick Order** from the company storefront. The Quick Order page will open, as shown in the image below.
+**Step: 1** Go to **My Account >> Profile >> Quick Order** from the company storefront. The Quick Order page will open, as shown in the image below.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/quick-1.png" alt="Quick Order" />
 

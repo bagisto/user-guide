@@ -14,6 +14,8 @@ The header offer is a short promotional line with a link, shown in the top bar o
 
 <ImagePopup src="/images/configure/content-header-offer.png" alt="Header Offer Title and Copyright Content sections of the Content screen" />
 
+Once saved, the offer and its link appear in the top bar of the storefront header.
+
 <ImagePopup src="/images/configure/content-header-offer-storefront.png" alt="Header offer line with its SHOP NOW link in the top bar of the storefront" />
 
 ## Copyright content

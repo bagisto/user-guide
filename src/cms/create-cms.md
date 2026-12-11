@@ -6,7 +6,7 @@ CMS pages are the content pages of your storefront, such as About Us, your shipp
 
 Go to **CMS** to see your pages. The **Pages** list shows each page's **ID**, **Channel**, **Page Title** and **URL Key**, with icons to view the page on the storefront, edit it and delete it. Click **Export** to download the list as **CSV**, **XLS** or **XLSX**.
 
-<ImagePopup src="/images/cms/pages.png" alt="The CMS Pages list with the ten pages a new store includes" />
+<ImagePopup src="/images/cms/pages.png" alt="The CMS Pages list with the ten pages a new store includes and the channel each is shown on" />
 
 ## Create a page
 

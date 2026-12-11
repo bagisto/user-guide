@@ -1,6 +1,6 @@
 # Company Registration
 
-Company Registration allows businesses to join the storefront and manage their organization profile easily.
+Company Registration allows businesses to join the storefront and manage their organization profile.
 
 It ensures that companies can quickly become part of your B2B platform.
 
@@ -8,7 +8,7 @@ Once registered, companies can manage their profile, access dashboards, and use 
 
 ## Steps to Register a Company
 
-**Step: 1** On the storefront, click on **Sign Up** from the header menu, as shown in the image below.
+**Step: 1** On the storefront, click **Sign Up** from the header menu, as shown in the image below.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/1.png" alt="Sign Up" />
 
@@ -71,7 +71,7 @@ Using the **Companies** menu in the admin panel, you can view all registered com
 
 ### Steps to Manage Companies
 
-Log in to the Admin Panel and navigate to **B2B → Companies**. The companies list will be displayed, as shown in the image below.
+Log in to the Admin Panel and navigate to **B2B >> Companies**. The companies list will be displayed, as shown in the image below.
 
 From the list you can **Approve** or **Disable** companies (when approval is required), update their status, **Assign a Sales Representative** to one or more companies, and edit or delete them.
 
@@ -85,7 +85,7 @@ Admins can create a new company from the backend by filling in all the required 
 
 #### Steps to Create a Company
 
-**Step: 1** In the Admin Panel, navigate to **B2B → Companies** and click **Create Company**. The company creation form will open, as shown in the image below.
+**Step: 1** In the Admin Panel, navigate to **B2B >> Companies** and click **Create Company**. The company creation form will open, as shown in the image below.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/7.png" alt="Create Company" />
 

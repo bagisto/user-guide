@@ -32,13 +32,13 @@ After entering the details, click **Request A Quotation** to submit your quotati
 
 > **Note:** The administrator can set a **Minimum Cart Amount** required before a quote can be requested. If your cart total is below that amount, you will see a message and the **Request For Quote** button will be unavailable until the minimum is met.
 
-**Step: 4** Once submitted, the quotation will be available under **My Account → Profile → Quotations**, where you can track its status and view quotation details.
+**Step: 4** Once submitted, the quotation will be available under **My Account >> Profile >> Quotations**, where you can track its status and view quotation details.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/4-qoute.png" alt="Quotation Listing" />
 
 ## Quotation Management (Admin End)
 
-The administrator can review all quotation requests by navigating to **B2B → Quotations** in the Admin Panel.
+The administrator can review all quotation requests by navigating to **B2B >> Quotations** in the Admin Panel.
 
 The admin can:
 

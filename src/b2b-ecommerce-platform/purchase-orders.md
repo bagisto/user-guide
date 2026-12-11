@@ -6,7 +6,7 @@ It helps businesses monitor procurement activities, track order progress, and ma
 
 ### Steps to View Purchase Orders
 
-Go to **My Account → Profile → Purchase Orders** from the company storefront.
+Go to **My Account >> Profile >> Purchase Orders** from the company storefront.
 
 The My Purchase Orders page will appear, showing all existing purchase orders with options to search, filter, and manage them.
 
@@ -32,9 +32,9 @@ The My Purchase Orders page will appear, showing all existing purchase orders wi
 
 **Note:**
 
-Company users can easily track and manage their orders while maintaining visibility into negotiated totals and order statuses for efficient procurement management.
+Company users can track and manage their orders while maintaining visibility into negotiated totals and order statuses for efficient procurement management.
 
-> **View Order:** Once a purchase order has placed a sales order, any member of the company who has the **Purchase Orders** permission can open the underlying sales order using the **View Order** link from the purchase order details — not just the member who originally placed it.
+> **View Order:** Once a purchase order has placed a sales order, any member of the company who has the **Purchase Orders** permission can open the underlying sales order using the **View Order** link from the purchase order details — not only the member who originally placed it.
 
 ### Purchase Orders (Admin End)
 
@@ -44,7 +44,7 @@ This section provides a complete overview of each company’s procurement activi
 
 ### Steps to View Purchase Orders
 
-Go to **Admin Panel → B2B → Purchase Orders**.
+Go to **Admin Panel >> B2B >> Purchase Orders**.
 
 The Purchase Orders page will appear, showing a complete list of all purchase orders placed by companies.
 

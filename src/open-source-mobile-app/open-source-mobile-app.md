@@ -2,9 +2,9 @@
 
 [Bagisto Mobile App](https://github.com/bagisto/opensource-ecommerce-mobile-app) is changing the game in shopping with its open-source eCommerce mobile app solution. 
 
-This app easily turns your Bagisto store into a strong mobile platform, allowing for real-time updates of products, categories, etc.
+This app turns your Bagisto store into a strong mobile platform, allowing for real-time updates of products, categories, etc.
 
-With a simple interface, handling orders is super easy, making it a must-have for both tech-savvy people and those just starting with eCommerce.
+With a simple interface, handling orders is straightforward, making it a must-have for both tech-savvy people and those new to eCommerce.
 
 This Laravel Mobile App is built on the Bagisto eCommerce framework and uses the powerful Laravel stack, providing lots of features for a smooth and effective mobile shopping experience. 
 
@@ -33,27 +33,27 @@ https://apps.apple.com/us/app/mobikul-bagisto-laravel-app/id6447519140
 
 ### Bagisto Mobile App Admin Configuration
 
-The admin can control the Bagisto Laravel mobile app from the backend easily by following a few simple steps. 
+The admin can control the Bagisto Laravel mobile app from the backend by following the steps below. 
 
 Each configuration step is displayed one at a time in the tabs below.
 
-To set up the Laravel mobile app, the admin should go to **Configure -> GraphQL API**.
+To set up the Laravel mobile app, the admin should go to **Configure >> GraphQL API**.
 
 <ImagePopup src="/images/native-mobile-app/1.png" alt="Bagisto Mobile App Admin Configuration" />
 
-**1) Private Key JSON File Content:** To access the server key, just click the link located below the input box and set up the project on Firebase.
+**1) Private Key JSON File Content:** To access the server key, click the link located below the input box and set up the project on Firebase.
 
 **2) Notification Topic:** The administrator has the ability to choose a name for the Bagisto Laravel mobile application.
 
 ### Push Notifications
 
-The Mobikul mobile app's push notifications can be easily controlled from the backend.
+The Mobikul mobile app's push notifications can be controlled from the backend.
 
-To do this, the admin should go to **Settings -> Push Notifications**.
+To do this, the admin should go to **Settings >> Push Notifications**.
 
 <ImagePopup src="/images/native-mobile-app/2.png" alt="Push Notifications" />
 
-Also, for adding a new notification the admin can click on the Add Notification button.
+Also, for adding a new notification the admin can click **Add Notification**.
 
 <ImagePopup src="/images/native-mobile-app/3.png" alt="Add Notification Form" />
 
@@ -113,7 +113,7 @@ This makes it easy to log in whenever they want to use it.
 
 **Sign Up –> Make An Account**
 
-The user of the Laravel native mobile app builder can easily register the app by completing the registration form. 
+The user of the Laravel native mobile app builder can register the app by completing the registration form. 
 
 This way, the app user can input their basic information to become a customer.
 
@@ -125,7 +125,7 @@ Once a customer finishes signing up, they can log in using the email ID and pass
 
 #### Forgot your password?
 
-Users can change their password by clicking on the Forgot Password link.
+Users can change their password by clicking **Forgot Password**.
 
 <ImagePopup src="/images/native-mobile-app/8.png" alt="Forgot your password?" />
 
@@ -135,13 +135,13 @@ There are two types of categories in the Laravel mobile application.
 
 <ImagePopup src="/images/native-mobile-app/9.png" alt="Categories" />
 
-**1) Parent category:** Users can click on the name of the main category to see it.
+**1) Parent category:** Users can click the name of the main category to see it.
 
-**2) Child category:** Users can click on the subcategory within the main category to view the subcategory.
+**2) Child category:** Users can click the subcategory within the main category to view the subcategory.
 
 <ImagePopup src="/images/native-mobile-app/10.png" alt="Child Categories" />
 
-Now after clicking on the child category, all products will show added by the admin. Child category will be listed shown in the **Grid** and **List** view.
+After clicking the child category, all products will show added by the admin. Child category will be listed shown in the **Grid** and **List** view.
 
 **1) List View:** In List view products are added to the list.
 
@@ -151,7 +151,7 @@ Now after clicking on the child category, all products will show added by the ad
 
 ### Account Information
 
-Once you log into the mobile app, you can check your account info by going to the side menu and clicking on Dashboard. 
+Once you log into the mobile app, you can check your account info by going to the side menu and clicking **Dashboard**. 
 
 In this section, you can quickly look at and go over your account details.
 
@@ -178,7 +178,7 @@ This part is for the app user to keep their personal info about their account. I
 
 This contains the information about the Default Billing Address, Default Shipping Address, and Manage Other Addresses.
 
-The app user can click on any address to edit the details on the address from the edit button or else can add a new address.
+The app user can click any address to edit the details on the address from the edit button or else can add a new address.
 
 <ImagePopup src="/images/native-mobile-app/14.png" alt="Address" />
 
@@ -192,7 +192,7 @@ The app user can click on any address to edit the details on the address from th
 
 #### Compare Products
 
-Users can compare products side by side within the app, allowing them to easily view and evaluate differences in features.
+Users can compare products side by side within the app, allowing them to view and evaluate differences in features.
 
 <ImagePopup src="/images/native-mobile-app/16.png" alt="Compare Products" />
 
@@ -200,7 +200,7 @@ Users can compare products side by side within the app, allowing them to easily 
 
 The page shows information about the products that users of the app can look at. So, this page includes the following details-
 
-**Add to Cart –** Users can click the Add To Cart button to put the product in their cart for later checkout.
+**Add to Cart –** Users can click **Add To Cart** to put the product in their cart for later checkout.
 
 <ImagePopup src="/images/native-mobile-app/17.png" alt="Product View" />
 
@@ -218,7 +218,7 @@ Here, users review the price details and place the order. The app shows a confir
 
 ### Dark Theme
 
-The app has a dark theme that users can choose. If you tap on the Change theme button, the app will switch to a dark color theme, like you can see in the picture below.
+The app has a dark theme that users can choose. If you tap **Change theme**, the app will switch to a dark color theme, like you can see in the picture below.
 
 <ImagePopup src="/images/native-mobile-app/20.png" alt="Dark Theme" />
 

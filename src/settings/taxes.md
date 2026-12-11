@@ -5,7 +5,7 @@ Bagisto adds tax to an order using two things you set up under **Settings >> Tax
 - **Tax rates** – the percentage charged in a location, such as 8.875% in New York.
 - **Tax categories** – groups of tax rates that you assign to products.
 
-Create your tax rates first, then a tax category that includes them, and then assign the category to your products. At checkout, Bagisto looks through the rates in each product's tax category and applies the one that matches the address.
+Create your tax rates first, then a tax category that includes them, and assign the category to your products. At checkout, Bagisto looks through the rates in each product's tax category and applies the one that matches the address.
 
 How tax is calculated and displayed, such as which address is used and whether prices include tax, is set under [Configure >> Sales >> Taxes](../configure/taxes.md).
 

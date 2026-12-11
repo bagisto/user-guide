@@ -14,9 +14,13 @@ Super Admins set up product visibility, manage channels, and design themes to ma
 
 ### Steps to Sign In
 
-1. Visit the registration page and click the **Super Admin Login** button located in the top right corner.
+1. Visit the registration page.
 
-2. Enter your registered **Email Address and Password**, then click **Sign In** to access the panel.
+2. Click the **Super Admin Login** button located in the top right corner.
+
+3. Enter your registered **Email Address** and **Password**.
+
+4. Click **Sign In** to access the panel.
 
 <ImagePopup src="/images/multi-tenant-ecommerce/1-super-login.png" alt="Super Admin Login" />
 
@@ -54,7 +58,7 @@ Finally, click the **Save Tenant** button to save the new tenant.
 
 ## Tenant Insights
 
-To view all the details about a tenant, navigate to **Tenants → Tenants** and click on the **View** icon.
+To view all the details about a tenant, navigate to **Tenants >> Tenants** and click the **View** icon.
 
 Under the **Tenant Insights**, the Super Admin can see all the information about the tenant's store, as shown in the image below:
 
@@ -90,7 +94,7 @@ However, the **Super Admin** also has the ability to **delete** a tenant if need
 
 ## Tenant’s Customer
 
-By navigating to **Tenants → Customers**, the Super Admin can view all the customer lists of their tenants, as shown in the image below:
+By navigating to **Tenants >> Customers**, the Super Admin can view all the customer lists of their tenants, as shown in the image below:
 
 <ImagePopup src="/images/multi-tenant-ecommerce/7-super-customer-list.png" alt="Super Admin Customer List" />
 
@@ -98,7 +102,7 @@ By navigating to **Tenants → Customers**, the Super Admin can view all the cus
 
 ## Tenant’s Products
 
-By navigating to **Tenants → Products**, the Super Admin can view all the product lists of their tenants, as shown in the image below:
+By navigating to **Tenants >> Products**, the Super Admin can view all the product lists of their tenants, as shown in the image below:
 
 <ImagePopup src="/images/multi-tenant-ecommerce/8-super-product-list.png" alt="Super Admin Product List" />
 
@@ -106,7 +110,7 @@ By navigating to **Tenants → Products**, the Super Admin can view all the prod
 
 ## Tenant’s Orders
 
-By navigating to **Tenants → Orders**, the Super Admin can view all the orders of their tenants, as shown in the image below:
+By navigating to **Tenants >> Orders**, the Super Admin can view all the orders of their tenants, as shown in the image below:
 
 <ImagePopup src="/images/multi-tenant-ecommerce/9-super-order-list.png" alt="Super Admin Order List" />
 

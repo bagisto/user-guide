@@ -2,7 +2,7 @@
 
 The Requisition Lists feature allows companies to save multiple products for future or bulk purchases, making repeat ordering faster and more organized.
 
-Go to **My Account → Profile → Requisitions** from the company storefront.
+Go to **My Account >> Profile >> Requisitions** from the company storefront.
 
 ### My Requisition Lists Page
 
@@ -14,7 +14,7 @@ It provides a quick view of each list’s details and available actions. As show
 
 If no requisition lists exist, the message **“No Records Available”** will appear.
 
-To create a new list, click on **Create**.
+To create a new list, click **Create**.
 
 ### Create Requisition List
 
@@ -44,13 +44,13 @@ Each list can be managed, edited, or removed as needed.
 
 This option allows users to add products directly to an existing requisition list from the product page.
 
-From the product page, click **Add To Requisition List**, then select a list (e.g., Wish) from the dropdown menu to save the product.
+From the product page, click **Add To Requisition List** and select a list (e.g., Wish) from the dropdown menu to save the product.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/4-requisition.png" alt="Add Products to Requisition List" />
 
 ### Manage Requisition List
 
-After adding products, users can easily manage their saved items within the requisition list.
+After adding products, users can manage their saved items within the requisition list.
 
 This page appears when you click the **Edit** icon under the **Actions** column on the My Requisition Lists page.
 

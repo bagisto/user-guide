@@ -12,7 +12,7 @@ In the admin panel, the address forms follow the settings of the customer's chan
 4. Switch **Zip** on or off.
 5. Click **Save Configuration**.
 
-<ImagePopup src="/images/configure/customer-address.png" alt="Requirements and Information sections of the Address screen" />
+<ImagePopup src="/images/configure/customer-address.png" alt="Requirements, Information and Countries sections of the Address screen, with three allowed countries chosen" />
 
 All three are on by default. The requirements apply on the storefront to the address forms in the customer account, the addresses at checkout and the **Estimate Shipping and Tax** form on the cart page. In the admin panel, the address form you create an order with marks **Country** and **State** as required or optional to match, but the admin panel still asks for a country, state and zip before it saves an address.
 

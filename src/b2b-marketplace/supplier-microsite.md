@@ -8,9 +8,11 @@ This helps suppliers build trust, promote their business, and reach more custome
 
 ## Create a New Supplier Account
 
-1. Go to **Supplier Login** and click **Sign In**.
+1. Go to **Supplier Login**.
 
-2. Fill in the required details:
+2. Click **Sign In**.
+
+3. Fill in the required details:
 
    - **First Name** – Enter the first name.
 
@@ -24,7 +26,7 @@ This helps suppliers build trust, promote their business, and reach more custome
 
    - **Company URL** – Add your company URL.
 
-3. Click the **Register** button to create a supplier account.
+4. Click the **Register** button to create a supplier account.
 
    <ImagePopup src="/images/b2b-marketplace/2-create-supplier.png" alt="Create Supplier Account" />
 
@@ -180,7 +182,7 @@ To boost your shop’s visibility on search engines, you can fill out SEO fields
 
 <ImagePopup src="/images/b2b-marketplace/12-seo.png" alt="SEO Settings" />
 
-After filling in all the required details, click on the **Save** button.
+Click **Save**.
 
 ## Store Frontend View
 

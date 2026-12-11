@@ -4,7 +4,7 @@ The Company Attributes feature lets administrators extend the company profile wi
 
 Custom attributes can optionally be shown on the storefront company registration form and are displayed on the company profile.
 
-Navigate to **Admin Panel → B2B → Company Attributes**.
+Navigate to **Admin Panel >> B2B >> Company Attributes**.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/attribute-1.png" alt="Company Attributes" />
 
@@ -52,9 +52,11 @@ The **Mapping** screen controls how attributes are grouped and arranged on the c
 
 **Step: 1** From the Company Attributes list, click **Mapping**.
 
-**Step: 2** Create groups with **Add Group**, then drag unassigned attributes into the groups or columns to arrange the layout.
+**Step: 2** Create groups with **Add Group**.
 
-**Step: 3** Click **Save Mapping** to apply the changes.
+**Step: 3** Drag unassigned attributes into the groups or columns to arrange the layout.
+
+**Step: 4** Click **Save Mapping** to apply the changes.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/attribute-3.png" alt="Company Attribute Mapping" />
 

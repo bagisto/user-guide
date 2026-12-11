@@ -15,7 +15,7 @@ Before you start:
 2. Click **Create Order**. The **Select Customer** panel opens.
 3. In **Search by email or name**, type at least two letters of the customer's name or email. Each match shows the customer's name and email, and the channel they belong to.
 
-   <ImagePopup src="/images/orders/select-customer.png" alt="Select Customer panel with a matching customer listed" />
+   <ImagePopup src="/images/orders/select-customer.png" alt="Select Customer panel with the matching customers and the channel each belongs to" />
 
 4. Click the customer. The **Create Order for** page opens with the customer's name.
 

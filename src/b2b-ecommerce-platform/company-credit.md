@@ -2,11 +2,11 @@
 
 The Company Credit feature gives companies a buy-now-pay-later credit account. An administrator allocates a credit limit to a company; members can then place orders using the **Pay By Credit** payment method at checkout, drawing down the available credit. Every change to the balance is recorded in an audited credit ledger.
 
-> **Note:** Company Credit must first be enabled under **Admin Panel → Configure → B2B Suite → Company Credit**. See the [Configuration](./configuration) guide.
+> **Note:** Company Credit must first be enabled under **Admin Panel >> Configure >> B2B Suite >> Company Credit**. See the [Configuration](./configuration) guide.
 
 ## Company Credit (Admin End)
 
-Navigate to **Admin Panel → B2B → Company Credit**. The page lists all companies along with their company name and email so you can manage credit per company.
+Navigate to **Admin Panel >> B2B >> Company Credit**. The page lists all companies along with their company name and email so you can manage credit per company.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/credit-1.png" alt="Company Credit List" />
 
@@ -69,7 +69,7 @@ The **Credit History** section is a full audited ledger of every change to the c
 
 ## Company Credit (Storefront)
 
-Company members can view their credit account from **My Account → Profile → Company Credit**.
+Company members can view their credit account from **My Account >> Profile >> Company Credit**.
 
 This page shows the company's **Credit Limit**, **Outstanding Balance** and **Available Credit**, along with the same credit history (transactions) recorded by the admin.
 

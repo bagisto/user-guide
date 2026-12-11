@@ -8,7 +8,7 @@ For example, if your base currency is the US Dollar and the exchange rate for th
 
 Go to **Settings >> Exchange Rates** to see each rate with its **ID**, **Currency Name** and **Exchange Rate**. From Bagisto 2.5.3, the **Exchange Rate** column reads as a conversion from your base currency, such as `1 USD = 0.92 EUR`, and you can find a rate by using **Filter** with the rate itself, such as `0.92`.
 
-<ImagePopup src="/images/settings/exchange-rates.png" alt="Exchange Rates grid with a Euro rate and the Update Exchange Rate and Create Exchange Rate buttons" />
+<ImagePopup src="/images/settings/exchange-rates.png" alt="Exchange Rates grid listing each rate as a conversion from the base currency, with the Update Exchange Rate and Create Exchange Rate buttons" />
 
 ## Create an exchange rate
 

@@ -1,8 +1,6 @@
 # Customer Reviews
 
-Reviews let shoppers rate a product and tell other shoppers what they think of it. Reviews build
-trust in your products, so they help sell them. Every new review waits for your approval, and
-nothing appears on the storefront until you've approved it under **Customers >> Reviews**.
+Reviews let shoppers rate a product and tell other shoppers what they think of it. Reviews build trust in your products, so they help sell them. Every new review waits for your approval, and nothing appears on the storefront until you've approved it under **Customers >> Reviews**.
 
 ## How shoppers write a review
 
@@ -24,19 +22,13 @@ The shopper sees *Review submitted successfully.*, and the review is held as **P
 
 From Bagisto 2.5.2, each new review also appears in the admin panel's [notifications](../getting-started/admin-panel.md#notifications) as *New review awaiting approval*, for admins whose role can see reviews.
 
-Signed-in customers can write reviews while **Allow Customer Review** is on. While **Allow Guest
-Review** is also on, shoppers who aren't signed in can write them too, and they enter their
-**Name** with the review. Both settings are described in [Review](../configure/review.md), along
-with [what shoppers can submit](../configure/review.md#what-shoppers-can-submit) in a review.
+Signed-in customers can write reviews while **Allow Customer Review** is on. While **Allow Guest Review** is also on, shoppers who aren't signed in can write them too, and they enter their **Name** with the review. Both settings are described in [Review](../configure/review.md), along with [what shoppers can submit](../configure/review.md#what-shoppers-can-submit) in a review.
 
 ### What shoppers see
 
-The **Reviews** tab shows approved reviews only, with the product's rating summary and the photos
-and videos attached to each review. When [Review Translation](../generative-ai/review-translation.md)
-is on, a **Translate** button under each review shows it in the shopper's language.
+The **Reviews** tab shows approved reviews only, with the product's rating summary and the photos and videos attached to each review. When [Review Translation](../generative-ai/review-translation.md) is on, a **Translate** button under each review shows it in the shopper's language.
 
-Customers see every review they've written, whatever its status, under **Reviews** in their
-account. See [Customer Account](./customer-account.md#reviews).
+Customers see every review they've written, whatever its status, under **Reviews** in their account. See [Customer Account](./customer-account.md#reviews).
 
 ## The reviews list
 
@@ -54,8 +46,7 @@ Each row shows three columns:
 
 - **Search:** type in the search box to find reviews by product, title or rating.
 - **Filter:** click **Filter** and filter by **Status**, **Rating**, **Id**, **Title** or **Date**.
-- **Sort:** click **Name**, **Product**, **Status**, **Rating**, **Date**, **Id** or **Title** in
-  the header row.
+- **Sort:** click **Name**, **Product**, **Status**, **Rating**, **Date**, **Id** or **Title** in the header row.
 
 ### Row actions
 
@@ -71,9 +62,7 @@ Each row shows three columns:
 
 <ImagePopup src="/images/customer/review-status.png" alt="Edit Review panel with the review details and the Status list" />
 
-The panel shows the **Customer**, **Product**, **ID** and **Date**, the **Rating**, **Title** and
-**Comment**, and any **Images** the reviewer attached. Only the status can be changed: the review
-stays as the reviewer wrote it.
+The panel shows the **Customer**, **Product**, **ID** and **Date**, the **Rating**, **Title** and **Comment**, and any **Images** the reviewer attached. Only the status can be changed: the review stays as the reviewer wrote it.
 
 ### What each status does
 
@@ -88,12 +77,10 @@ stays as the reviewer wrote it.
 1. Go to **Customers >> Reviews**.
 2. Tick the reviews.
 3. Open **Select Action**.
-4. Choose **Delete**, or point to **Update Status** and choose **Pending**, **Approved** or
-   **Disapproved**.
+4. Choose **Delete**, or point to **Update Status** and choose **Pending**, **Approved** or **Disapproved**.
 
 Deleting a review can't be undone.
 
 ## Related settings
 
-Who can write reviews, whether reviewer names are masked on the storefront and what the rating
-summary counts are set in [Review](../configure/review.md).
+Who can write reviews, whether reviewer names are masked on the storefront and what the rating summary counts are set in [Review](../configure/review.md).

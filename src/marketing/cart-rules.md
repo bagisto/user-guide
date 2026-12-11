@@ -110,20 +110,21 @@ There's no discount when **Free Quantity (Y)** is more than **Buy X Quantity**, 
 
 Generate many unique codes for one rule, for example to send a different code to each subscriber.
 
-1. Create a rule with **Coupon Type** set to **Specific Coupon** and **Auto Generate Coupon** set to **Yes**, and save it.
+1. Create a rule with **Coupon Type** set to **Specific Coupon** and **Auto Generate Coupon** set to **Yes**.
 
    <ImagePopup src="/images/marketing/cart-rule-auto-generate.png" alt="The General section with Specific Coupon, Auto Generate Coupon set to Yes and the note about generating codes after saving" />
 
-2. In **Marketing >> Promotions >> Cart Rules**, click the edit icon of the rule.
-3. In the **Generated Coupons** section, click **Generate Coupons**.
-4. Enter the **Coupon Quantity**, 1 or more.
-5. Enter the **Coupon Length**. It's 12 by default and must be at least 10, not counting the prefix and suffix.
-6. Choose the **Code Format**: **Alphanumeric**, **Alphabetical** or **Numeric**.
-7. Enter a **Code Prefix** and a **Code Suffix**, if you like.
+2. Click **Save Cart Rule**.
+3. In **Marketing >> Promotions >> Cart Rules**, click the edit icon of the rule.
+4. In the **Generated Coupons** section, click **Generate Coupons**.
+5. Enter the **Coupon Quantity**, 1 or more.
+6. Enter the **Coupon Length**. It's 12 by default and must be at least 10, not counting the prefix and suffix.
+7. Choose the **Code Format**: **Alphanumeric**, **Alphabetical** or **Numeric**.
+8. Enter a **Code Prefix** and a **Code Suffix**, if you like.
 
    <ImagePopup src="/images/marketing/cart-rule-generate-coupons.png" alt="The Generate Coupons dialog with a quantity of 5, a length of 12, the Alphanumeric format and a VIP- prefix" />
 
-8. Click **Generate**.
+9. Click **Generate**.
 
 The codes are listed under **Generated Coupons** with their **ID**, **Coupon Code**, **Times Used**, **Created Date** and **Expiration Date**. Delete a code with its delete icon, or select several codes and delete them together. Click **Export** to download the list.
 

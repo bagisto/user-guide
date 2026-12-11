@@ -8,7 +8,7 @@ Each catalog defines three things:
 * **Category visibility** – the storefront navigation and category pages are automatically limited to the categories derived from the assigned products.
 * **Pricing** – custom flat prices, percentage discounts, or quantity-based (tier) pricing for the catalog's products.
 
-Navigate to **Admin Panel → B2B → Company Catalogs**.
+Navigate to **Admin Panel >> B2B >> Company Catalogs**.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/catalog-1.png" alt="Company Catalogs" />
 

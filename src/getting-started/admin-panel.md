@@ -101,15 +101,18 @@ You see only the notifications your [role](../settings/roles.md) allows, for exa
 The bell is refreshed when you open or reload a page. If your developer has set up real-time notifications, it also updates on its own as notifications come in.
 
 1. Click the bell in the header. Your six latest notifications are listed, with the unread ones in bold.
+
+   <ImagePopup src="/images/getting-started/admin-notifications.png" alt="Notifications menu listing the latest notifications, with the unread count and the Mark all as read link" />
+
 2. Click a notification to open what it's about, such as the order. The notification is marked as read.
 
 - The dot at the end of a notification marks it as read, or as unread again.
 - **Mark all as read** marks every notification as read.
 - **View all notifications** opens the **Notifications** page. Choose **All**, **Unread** or a type, such as **Orders** or **System**, to filter the list, which is grouped by day. There, **Mark all as read** marks only the type you have chosen, or every notification under **All** and **Unread**.
 
-On Bagisto 2.5.0 and 2.5.1, notifications cover orders only, and the **Notifications** page filters them by order status.
+<ImagePopup src="/images/getting-started/admin-notifications-page.png" alt="Notifications page with the type filters on the left and today's notifications on the right" />
 
-<ImagePopup src="/images/getting-started/admin-notifications.png" alt="Notifications menu listing new orders with the Mark as Read and View All links" />
+On Bagisto 2.5.0 and 2.5.1, notifications cover orders only, and the **Notifications** page filters them by order status.
 
 ### Working with lists
 

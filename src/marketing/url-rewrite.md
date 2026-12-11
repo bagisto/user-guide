@@ -33,7 +33,7 @@ When you change the URL key of a product, category or CMS page, Bagisto adds a *
 ### How rewrites are matched
 
 - **The Request Path matches the whole address** after your store's domain, without the leading `/`.
-- **For a CMS page, choose CMS Page in For** and enter the part after `page/` in **Request Path**, for example `shipping-info` for `/page/shipping-info`.
+- **For a CMS page, the Request Path is the part after `page/`.** Choose **CMS Page** in **For** and enter it, for example `shipping-info` for `/page/shipping-info`.
 - **The Target Path is a path on your store or a full web address.** To send visitors to a CMS page, include `page/`, for example `page/shipping-policy`.
 
 ## Manage URL rewrites

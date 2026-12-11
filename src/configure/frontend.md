@@ -31,6 +31,8 @@ The **Category view page configuration** section decides where a category's desc
 4. Switch **Collapsible Description** on or off.
 5. Click **Save Configuration**.
 
+<ImagePopup src="/images/configure/products-category-view-page.png" alt="Category view page configuration section with Description Position and Collapsible Description" />
+
 Both settings are per channel, and their defaults keep the description above the products, shown in full.
 
 **Description Position:** **Above the Products**, the default, shows the description under the category banner, before the products. **Below the Products** moves it under the product list, so shoppers see the products first.

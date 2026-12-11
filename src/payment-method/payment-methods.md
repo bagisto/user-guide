@@ -80,7 +80,7 @@ The webhook lets Stripe tell your store about payments, refunds and disputes. Wi
 
 Razorpay takes payments in Indian rupees. After clicking **Place Order**, shoppers pay in a Razorpay payment window. If your store's base currency isn't **INR**, switch Razorpay off: it still shows at checkout, but the order can't be placed with it.
 
-<ImagePopup src="/images/configure/payment-razorpay.png" alt="Razorpay section with Status and Sandbox switched on" />
+<ImagePopup src="/images/configure/payment-razorpay.png" alt="Razorpay section with Status and Sandbox switched on and the webhook signing secret fields" />
 
 | Setting | What it does |
 |---|---|

@@ -71,7 +71,7 @@ This feature enables customers to submit their requirements and request a person
 
    <ImagePopup src="/images/b2b-marketplace/7-popup-rfq.png" alt="Product Information Popup" />
 
-4. When all requirements are filled, go to the top right corner and click the **Request for Quotes** button.
+4. When all requirements are filled, click the **Request for Quotes** button in the top right corner.
 
 Customers are redirected to **My Requested Quotes** after raising a request, where all their earlier requests are listed.
 
@@ -79,7 +79,7 @@ Customers are redirected to **My Requested Quotes** after raising a request, whe
 
 ### Reviewing the supplier's response
 
-1. Select a specific request you raised and click the **Action** icon to open the **Quote Request** page.
+1. On the request you raised, click the **Action** icon. The **Quote Request** page opens.
 
    <ImagePopup src="/images/b2b-marketplace/9-supplier-responsenew.png" alt="Supplier Response" />
 

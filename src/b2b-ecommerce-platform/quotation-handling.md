@@ -175,9 +175,11 @@ Once negotiation is complete, admins can finalize the quotation.
 
 1. Click the **Accept Last Quotation** button to approve.
 
-2. Enter a message and click **Save** to confirm.
+2. Enter a message.
 
-3. The quotation status updates to Accepted on the storefront, enabling the company to proceed with the purchase via the Add to Cart button.
+3. Click **Save** to confirm.
+
+4. The quotation status updates to Accepted on the storefront, enabling the company to proceed with the purchase via the Add to Cart button.
 
 <ImagePopup src="/images/b2b-ecommerce-platform/quatation-10.png" alt="Accept or Reject Quotation" />
 

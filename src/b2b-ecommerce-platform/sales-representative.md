@@ -10,7 +10,7 @@ There are two ways to assign a sales representative to a company.
 
 ### From the Company Edit Page
 
-**Step: 1** Navigate to **Admin Panel → B2B → Companies** and click **Edit** on a company.
+**Step: 1** Navigate to **Admin Panel >> B2B >> Companies** and click **Edit** on a company.
 
 **Step: 2** Open the **Sales Representative & Approval** section.
 
@@ -22,7 +22,7 @@ There are two ways to assign a sales representative to a company.
 
 ### Bulk Assignment from the Companies List
 
-**Step: 1** Navigate to **Admin Panel → B2B → Companies**.
+**Step: 1** Navigate to **Admin Panel >> B2B >> Companies**.
 
 **Step: 2** Select one or more companies using the checkboxes.
 

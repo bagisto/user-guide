@@ -9,7 +9,7 @@ The **Checkout** screen decides whether shoppers can buy at all, whether guests 
 3. In **Shopping Cart**, switch each setting described below on or off.
 4. Click **Save Configuration**.
 
-<ImagePopup src="/images/configure/checkout-settings.png" alt="Shopping Cart and Mini Cart sections of the Checkout screen" />
+<ImagePopup src="/images/configure/checkout-settings.png" alt="Shopping Cart and Mini Cart sections of the Checkout screen, with Order Note switched on" />
 
 In a new store, **Order Note** is off and the other four settings are on.
 
@@ -20,6 +20,8 @@ In a new store, **Order Note** is off and the other four settings are on.
 | **Cross-Sell Products** | Shows cross-sell products on the cart page. How many are shown is set under [Cart View Page](./cart-view-page.md). |
 | **Estimated Shipping** | Shows **Estimate Shipping and Tax** on the cart page, where shoppers enter their destination to see the shipping and tax before checkout. |
 | **Order Note** | Adds an **Order Note** box at checkout, above the **Place Order** button, once the customer has chosen how to pay. Customers can write up to 1,000 characters, such as delivery instructions. The note shows on the order in the admin panel, in the new order email to the admin and on the customer's order page. Saved per channel. Available from Bagisto 2.5.3. |
+
+<ImagePopup src="/images/configure/checkout-order-note-storefront.png" alt="Order Note box above the Place Order button at the storefront checkout" />
 
 ### Require an account for particular products
 

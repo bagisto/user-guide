@@ -45,6 +45,8 @@ If the order contains booking products that customers aren't allowed to cancel, 
 
 From Bagisto 2.5.3, customers can leave a note at checkout, such as delivery instructions, while **Order Note** is on for the channel in [Checkout](../configure/checkout.md#shopping-cart). The note is shown in an **Order Note** box above the order items, and in the new order email sent to the admin.
 
+<ImagePopup src="/images/orders/order-note.png" alt="Order Note box on the order page with the customer's delivery instructions" />
+
 ### Order items and totals
 
 **Order Items** lists each product with its price per unit and quantity, its options, its **SKU**, and how many units are **Ordered**, **Invoiced**, **Shipped**, **Refunded** and **Canceled**. On the right of each product are its **Price**, **Tax**, **Discount** (when the order has one) and **Sub Total**. Whether prices include tax follows the display settings in [Taxes](../configure/taxes.md).
