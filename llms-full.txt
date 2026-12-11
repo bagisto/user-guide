@@ -14,7 +14,7 @@ This guide is for merchants and store administrators. It shows you how to set up
 
 - **Sell any kind of product** – simple, configurable, virtual, downloadable, grouped, bundle and booking products, organized with categories, attributes and attribute families.
 - **Run several storefronts from one admin panel** – each channel has its own domain, theme, root category, languages and currencies.
-- **Sell internationally** – 22 languages with right-to-left support, multiple currencies and exchange rates.
+- **Sell internationally** – 23 languages with right-to-left support, multiple currencies and exchange rates.
 - **Manage stock across locations** – track inventory across warehouses and stores.
 - **Handle every order** – invoices, shipments, refunds, returns (RMA) and EU withdrawal requests.
 - **Take payments and ship** – online payments with Stripe, PayPal, Razorpay, PayU, PhonePe or PayGlocal, cash on delivery and money transfer, with flat rate and free shipping.
@@ -113,8 +113,8 @@ When you type in the search box, the matches appear under it, grouped in tabs:
 
 - **Dark mode**: the moon icon switches the admin panel between light and dark. Your choice is remembered in this browser.
 - **Visit Shop**: the shop icon opens your storefront in a new tab.
-- **Notifications**: the bell shows new orders. See [Notifications](#notifications).
-- **Account menu**: your profile picture or initial. It shows the Bagisto version, **My Account** and **Logout**.
+- **Notifications**: the bell shows new orders, return requests, system problems and more, with a count of the ones you haven't read. See [Notifications](#notifications).
+- **Account menu**: your profile picture or initial. It shows the Bagisto version, **My Account**, **System Health** and **Logout**. **System Health** is shown only if your role has the **Configure** permission, with a red count when checks need attention. See [System Health](../configure/about.md#system-health).
 
 <ImagePopup src="/images/getting-started/admin-header-icons.png" alt="Right side of the admin header with the dark mode, Visit Shop, notifications and account icons" />
 
@@ -142,15 +142,28 @@ The sidebar lists the parts of the admin panel. Click an item to open it; its pa
 
 ### Notifications
 
-A notification is added when an order is placed, and updated when the order's status changes.
+Notifications tell you about things that need your attention. They are grouped by type:
 
-The bell is refreshed when you open or reload a page. If your developer has set up real-time notifications, it also updates on its own as orders come in or change.
+- **Orders**: a new order, a canceled order or a refund.
+- **Customers**: a new customer account.
+- **Reviews**: a new review waiting for approval.
+- **RMA Requests**: a new return request.
+- **GDPR Data Requests**: a new request to update or delete a customer's data.
+- **Imports**: an import that has finished.
+- **System**: a problem that stops part of the store from working, such as a stopped queue worker or scheduler, or email that isn't set up. Once the problem is fixed, the notification turns green and its title starts with **Resolved:**. See [System Health](../configure/about.md#system-health).
 
-1. Click the bell in the header. Up to five unread notifications are listed, each with the order's status.
-2. Click a notification to open the order. The notification is marked as read.
+You see only the notifications your [role](../settings/roles.md) allows, for example orders only with the **Orders** permission and system problems only with **Configure**. Each admin user has their own read and unread state, so reading a notification doesn't mark it as read for anyone else.
 
-- **Mark as Read** marks every notification as read.
-- **View All** opens the **Notifications** page, where you can show **All** notifications or only those for **Order Pending**, **Order Processing**, **Order Canceled**, **Order Completed** or **Order Closed** orders.
+The bell is refreshed when you open or reload a page. If your developer has set up real-time notifications, it also updates on its own as notifications come in.
+
+1. Click the bell in the header. Your six latest notifications are listed, with the unread ones in bold.
+2. Click a notification to open what it's about, such as the order. The notification is marked as read.
+
+- The dot at the end of a notification marks it as read, or as unread again.
+- **Mark all as read** marks every notification as read.
+- **View all notifications** opens the **Notifications** page. Choose **All**, **Unread** or a type, such as **Orders** or **System**, to filter the list, which is grouped by day. There, **Mark all as read** marks only the type you have chosen, or every notification under **All** and **Unread**.
+
+On Bagisto 2.5.0 and 2.5.1, notifications cover orders only, and the **Notifications** page filters them by order status.
 
 <ImagePopup src="/images/getting-started/admin-notifications.png" alt="Notifications menu listing new orders with the Mark as Read and View All links" />
 
@@ -243,11 +256,11 @@ To follow up on unpaid invoices, see [Create Invoice](../orders/create-invoice.m
 
 **Today’s Sales**, **Today’s Orders** and **Today’s Customers** show today's figures so far, compared with the whole of yesterday.
 
-Below them, every order placed today is listed with the date and time it was placed, its status, total, payment method and channel, the customer's name and email, the billing city and country, and pictures of up to three items with a tile counting the rest. Click the arrow on an order to open it.
+Below them, every order placed today is listed with its order number, the date and time it was placed, its status, total, payment method and channel, the customer's name and email, the billing city and country, and pictures of up to three items with a tile counting the rest. Click the arrow on an order to open it.
 
 ## Stock Threshold
 
-**Stock Threshold** lists the five products with the least stock, lowest first, with each product's picture, name, SKU, price and quantity. Stock is counted per inventory source, so a product kept at two sources can appear twice.
+**Stock Threshold** lists the five products with the least stock, lowest first, with each product's picture, name, SKU, inventory source, price and quantity. Stock is counted per inventory source, so a product kept at two sources can appear twice, once for each source. Products with **Manage Stock** switched off aren't listed. On Bagisto 2.5.2 and earlier, the rows don't name the source, and products that don't manage their stock can appear.
 
 <ImagePopup src="/images/getting-started/dashboard-stock-threshold.png" alt="Stock Threshold card listing five products with their SKU, price and stock" />
 
@@ -324,8 +337,8 @@ See [Email Settings](../configure/email-settings.md) and [Notifications](../conf
 
 ### 10. Ask for scheduled tasks and the queue worker
 
-Some work runs on a timetable or in the background, such as nightly catalog rule prices, campaigns and queued emails. Ask your developer or hosting provider to set up the scheduler and, if your store uses a queue, a queue worker.
-See [Scheduled Tasks](./scheduled-tasks.md).
+Some work runs on a timetable or in the background, such as nightly catalog rule prices, campaigns and queued emails. Ask your developer or hosting provider to set up the scheduler and, if your store uses a queue, a queue worker. Then open **Configure >> About >> System Health** to check that they, and the store's email, are working.
+See [Scheduled Tasks](./scheduled-tasks.md) and [System Health](../configure/about.md#system-health).
 
 ### 11. Place a test order
 
@@ -372,6 +385,7 @@ Real-time admin notifications are optional. They need a real-time messaging serv
 | Reminder emails go out for overdue invoices | Once a day, at 3:00 | [Invoice Settings](../configure/invoice-settings.md) |
 | Product prices are recorded for the lowest-price disclosure, and old records are cleared | Every 15 minutes, and a clean-up once a day | [Omnibus Price Disclosure](../configure/omnibus.md) |
 | Exchange rates are updated from your rates provider | Only when **Scheduled Import** is switched on, daily, weekly or monthly at the time you choose | [Exchange Rates](../configure/exchange-rates-configurations.md) |
+| Photos shoppers searched with are deleted, except today's (from Bagisto 2.5.1) | Every night, just after midnight | [AI Image Search](../generative-ai/image-search.md) |
 
 Times follow your store's time zone.
 
@@ -385,7 +399,8 @@ When your store uses a queue, these wait for the queue worker:
 - recording what shoppers search for. See [Search Terms](../marketing/search-terms.md);
 - running imports. See [Data Transfer](../settings/data-transfer.md);
 - building sitemap files. See [Sitemaps](../marketing/sitemaps.md);
-- sending guests the link to their EU withdrawal request. See [EU Withdrawal](../orders/eu-withdrawal.md).
+- sending guests the link to their EU withdrawal request. See [EU Withdrawal](../orders/eu-withdrawal.md);
+- copying files already uploaded onto Amazon S3 or Cloudflare R2. See [File Management](../configure/file-management.md).
 
 ## Signs that something isn't running
 
@@ -399,6 +414,8 @@ When your store uses a queue, these wait for the queue worker:
 | Exchange rates stay the same after their scheduled time | The scheduler |
 
 If you notice any of these, ask your developer or hosting provider to check that the scheduler runs every minute and that the queue worker is running.
+
+From Bagisto 2.5.2, the store also watches for this itself. When the scheduler or the queue worker stops, admin users whose role has the **Configure** permission get a notification, and **Configure >> About >> System Health** shows the check that needs attention. See [System Health](../configure/about.md#system-health).
 
 # Command Palette
 
@@ -780,7 +797,7 @@ This is what a shopper does on the storefront:
 
 The search results open for the first keyword. Above the results, the photo is shown beside **Analyzed Keywords:** and the keywords found. The shopper can click another keyword to search for it instead. The keywords go straight to the search, without your review.
 
-If the file isn't an image, the shopper sees "Only images (.jpeg, .jpg, .png, ..) are allowed." If it's larger than 2 MB, they see "Size Limit Error". An image in another format, such as a HEIC photo from a phone, shows "Something went wrong, please try again later."
+If the file isn't an image, the shopper sees "Only images (.jpeg, .jpg, .png, ..) are allowed." If it's larger than 2 MB, they see "Size Limit Error". An image in another format, such as a HEIC photo from a phone, is refused with a message listing the formats that are accepted.
 
 ## With and without AI image search
 
@@ -791,6 +808,8 @@ The camera icon works even when AI image search is off, with a simpler way of re
 | **Who recognizes the photo** | The model you chose, at your AI provider | A basic recognition model that runs in the shopper's browser |
 | **What it finds** | Product type, material, color, style, a visible brand and key features | General names of common objects |
 | **If recognition fails** | The browser model is used instead | The shopper sees "Something went wrong, please try again later." |
+
+An SVG image is always recognized in the shopper's browser, even with AI image search on.
 
 ## What you control
 
@@ -806,6 +825,8 @@ To set everything up, see [Enable the storefront features](../configure/magic-ai
 ### Photos leave your store
 
 The photo is uploaded to your store so it can be shown beside the results. With AI image search on, it's also sent to the provider of the chosen model. If your privacy policy lists the services that process visitor data, add that provider.
+
+From Bagisto 2.5.1, your store keeps an uploaded photo only for the day it was uploaded. A scheduled task deletes the photos of every earlier day shortly after midnight, as long as your store's [scheduled tasks](../getting-started/scheduled-tasks.md) run. On Bagisto 2.5.0, uploaded photos are kept until someone deletes them from the server.
 
 # Review Translation
 
@@ -830,6 +851,7 @@ The review's text is replaced on the shopper's screen by the translation, in the
 
 - **Translations go straight to the shopper, without your review.** Try the feature on a few reviews before you switch it on for a channel.
 - **Each click is a new translation.** Translations aren't stored. Every click on **Translate** sends the review to the provider again, and each one is a separate request that the provider bills.
+- **A visitor can translate up to 10 reviews a minute.** Beyond that, **Translate** shows an error until the minute is up.
 
 ## What you control
 
@@ -1025,7 +1047,7 @@ Creating or duplicating a section saves it straight away, still hidden from shop
 
 1. In the section editor, click **+** beside **Sections**. The **Create Section** panel opens.
 2. Under **Type**, click the type of section.
-3. Enter a **Name**. It's shown in the **Sections** list, not to shoppers.
+3. Enter a **Name** of up to 255 characters. It's shown in the **Sections** list, not to shoppers.
 
    <ImagePopup src="/images/appearance/create-section.png" alt="The Create Section panel with Product Carousel chosen and the name Summer Picks" />
 
@@ -1209,7 +1231,7 @@ You return to **Channels**, where the message *Channel created successfully.* ap
 - When a visitor opens the channel's **Hostname**, Bagisto shows that channel's storefront. If an address doesn't match any channel, the first channel in the list is shown.
 - The storefront menu shows the subcategories of the channel's **Root Category**.
 - A product appears on the channel's storefront only when the channel is selected in the product's **Channels** section.
-- Many settings under **Configure** can differ per channel. When your store has more than one channel, choose the channel at the top of the configuration page.
+- Many settings under **Configure** can differ per channel. From Bagisto 2.5.2 these include the countries shoppers can choose in addresses, under [Configure >> Customer >> Address](../configure/address.md). When your store has more than one channel, choose the channel at the top of the configuration page.
 
 ## Channel fields
 
@@ -1327,7 +1349,7 @@ The message *Locale created successfully.* appears and the locale is added to th
 | **Code** | A unique code for the language, such as `ko` or `pt_BR`. Use at least two characters: start with a letter, then letters, numbers or underscores. You can't change the code later. |
 | **Name** | The name of the language. |
 | **Direction** | The direction the language is written in: **LTR** (left to right) or **RTL** (right to left). Choose one; the field is required. |
-| **Locale Logo** | An optional image for the language, such as a flag, shown beside the language in the storefront header's language menu. Use a PNG, JPEG, JPG or WEBP image. A size of 24 × 16 px is recommended. |
+| **Locale Logo** | An optional image for the language, such as a flag, shown beside the language in the storefront header's language menu. Use a PNG, JPEG, JPG, SVG or WEBP image. A size of 24 × 16 px is recommended. |
 
 ## Offer the locale on a channel
 
@@ -1443,7 +1465,7 @@ For example, if your base currency is the US Dollar and the exchange rate for th
 
 ## Your exchange rates
 
-Go to **Settings >> Exchange Rates** to see each rate with its **ID**, **Currency Name** and **Exchange Rate**.
+Go to **Settings >> Exchange Rates** to see each rate with its **ID**, **Currency Name** and **Exchange Rate**. From Bagisto 2.5.3, the **Exchange Rate** column reads as a conversion from your base currency, such as `1 USD = 0.92 EUR`, and you can find a rate by using **Filter** with the rate itself, such as `0.92`.
 
 <ImagePopup src="/images/settings/exchange-rates.png" alt="Exchange Rates grid with a Euro rate and the Update Exchange Rate and Create Exchange Rate buttons" />
 
@@ -1529,7 +1551,7 @@ The message *Inventory Source Created Successfully* appears and the new source i
 | **Code** | A unique code for the source, such as `east_coast_warehouse`. Use at least two characters: start with a letter, then letters, numbers or underscores. |
 | **Name** | The name of the source, such as **East Coast Warehouse**. |
 | **Description** | Optional notes about the source. |
-| **Contact Information** | The contact person's **Name**, **Email** and **Contact Number**. The contact number can have only digits, with an optional `+` at the start. **Fax** is optional. When **Send a notification e-mail to the inventory source after creating a shipment** is on under [Configure >> Email >> Notifications](../configure/notifications.md), this **Email** gets an email for each shipment from the source. |
+| **Contact Information** | The contact person's **Name**, **Email** and **Contact Number**. The contact number can have digits with an optional `+` at the start, and spaces, dots, hyphens or brackets between them, such as `+1 (212) 555-0100`. **Fax** is optional. When **Send a notification e-mail to the inventory source after creating a shipment** is on under [Configure >> Email >> Notifications](../configure/notifications.md), this **Email** gets an email for each shipment from the source. |
 | **Source Address** | The full address of the source. Every address field is required. **State** is a list for countries that have one, and a text box for others. **Street** can be up to 60 characters of letters, numbers, spaces and `' - , ( )`; dots, slashes and `#` aren't accepted. **Postcode** is at least two letters, numbers, spaces or hyphens, and starts and ends with a letter or number. |
 | **Latitude** and **Longitude** | Optional map coordinates of the source, such as `40.7033` and `-74.0170`. Latitude is between -90 and 90, longitude between -180 and 180. |
 | **Priority** | An optional whole number shown in the grid to help you rank your sources. It doesn't change which source stock is sold or shipped from. If you leave it empty, `0` is saved. |
@@ -1569,6 +1591,8 @@ Virtual products aren't shipped. Their stock is taken when the order is invoiced
 ## Ship from a source
 
 When you [create a shipment](../orders/create-shipment.md), choose the **Source** the items ship from. Bagisto doesn't choose a source for you. The shipment form shows the **Qty. Available** at that source, and you enter the **Qty. To Ship**. It can't be more than the quantity left to ship or the stock at that source; otherwise *Qty. Invalid* appears when you save.
+
+For a product whose **Manage Stock** is off, the shipment form shows **Stock Not Managed**, and **Qty. Available** reads **Not Tracked**. The item can ship from any source, and no stock changes.
 
 ## Edit or delete an inventory source
 
@@ -1825,6 +1849,7 @@ A role with **Custom** permissions needs at least one permission. If a role ends
 - Menu items and buttons for things the role can't do are hidden.
 - If the user opens a page the role doesn't allow, for example from a bookmark, a **401 Unauthorized** page is shown.
 - If the role doesn't include **Dashboard**, the user goes straight to the first page the role allows when they sign in.
+- The user gets only the [notifications](../getting-started/admin-panel.md#notifications) for areas the role covers. For example, new order notifications need **Orders**, finished imports need **Imports**, and system problems need **Configure**.
 - If the role lets the user manage roles or users, they can give out only the permissions their own role has. **All** isn't offered under **Permissions**, the permission tree lists only their own permissions, and roles and users with more access than theirs have no edit or delete icon.
 
 ## Edit or delete a role
@@ -1856,7 +1881,7 @@ Data transfer imports products, customers and tax rates in bulk from a file, so 
 
 | Type | Each row is matched by | Notes |
 |---|---|---|
-| **Products** | SKU | Every product type except downloadable products. |
+| **Products** | SKU | Every product type except downloadable products. A SKU matches whatever its letter case, so `TSHIRT-01` in the file updates the product `tshirt-01`, which keeps its SKU. |
 | **Customers** | Email address | The customer group code in the file must already exist. |
 | **Tax Rates** | Identifier | A row has a single zip code or a zip range. Without a range, the zip code is required, so use `*` for every postcode. The rate must be more than 0. See [Taxes](./taxes.md). |
 
@@ -1970,6 +1995,8 @@ When an import runs in the queue and some batches don't finish, the message says
 
 You don't have to wait on the page. On **Settings >> Data Transfer >> Imports**, click **View Progress** or **Import** on the import's row to open its page again.
 
+From Bagisto 2.5.2, a finished import also sends a [notification](../getting-started/admin-panel.md#notifications), such as *Products import completed*, with the number of rows processed and skipped. Click it to open the import. It goes to admins whose role has the **Imports** permission.
+
 ## Edit or delete an import
 
 To run an import again with a corrected file or other settings:
@@ -2006,7 +2033,7 @@ The message *Import deleted successfully.* appears. The records it already impor
 
 <ImagePopup src="/images/configure/configuration-index.png" alt="Configuration page with the General, Magic AI and Sales groups of tiles" />
 
-Click **Back** to return to the tiles without saving. Two screens have no **Save Configuration** button: **Cache Management >> General**, whose buttons act straight away, and **About**, which only shows information.
+Click **Back** to return to the tiles without saving. Three screens have no **Save Configuration** button: **Cache Management >> General**, whose buttons act straight away, and the two **About** screens, **General** and **System Health**, which only show information.
 
 ## Find a setting
 
@@ -2049,13 +2076,13 @@ The groups appear on the **Configuration** page in this order.
 | **General** | [General](./general.md), [Content](./content.md), [Design](./design.md), [Exchange Rates](./exchange-rates-configurations.md), [Sitemap](./sitemap.md), [GDPR](./gdpr.md) | The weight unit and breadcrumbs, the header offer, footer text, speculation rules and custom scripts, the admin logo and category menu, automatic exchange rates, sitemap limits and privacy consent. |
 | **Magic AI** | [Generative AI (Magic AI)](./magic-ai.md) | Switching generative AI on, provider API keys, and the AI features of the admin panel and the storefront. |
 | **Sales** | [Shipping Settings](./shipping.md), [Shipping Methods](../shipping-method/shipping-methods.md), [Payment Methods](../payment-method/payment-methods.md), [Checkout](./checkout.md), [Order Settings](./orders-settings.md), [Invoice Settings](./invoice-settings.md), [Taxes](./taxes.md), [RMA](./rma.md), [EU Withdrawals](./eu-withdrawals.md) | Where you ship from, the shipping and payment methods, the cart and checkout, order and invoice numbers, tax calculation, returns and EU withdrawals. |
-| **Catalog** | [Products](./configurable-choices.md), [Inventory](./back-orders.md), [Rich Snippets](./rich-snippets.md) | Product listings and pages, reviews, sharing, upload limits, price disclosure, back orders and structured data for search engines. |
-| **Customer** | [Customer Settings](./settings.md), [Address](./address.md), [Google Captcha](./google-captcha.md) | New accounts, email verification, sign-in, social login, the wishlist and newsletter, address forms and bot protection. |
+| **Catalog** | [Products](./configurable-choices.md), [Inventory](./back-orders.md), [Rich Snippets](./rich-snippets.md) | Product listings, category and product pages, reviews, sharing, upload limits, price disclosure, back orders and structured data for search engines. |
+| **Customer** | [Customer Settings](./settings.md), [Address](./address.md), [Google Captcha](./google-captcha.md) | New accounts, email verification, sign-in, social login, the wishlist and newsletter, address forms, the countries customers can choose, and bot protection. |
 | **Email** | [Email Settings](./email-settings.md), [Notifications](./notifications.md) | How email is sent, the sender addresses and which emails go out. |
 | **Search Engines** | [Search Engines](./search-engines.md) | Whether product search runs on the database or on Elasticsearch, and the Elasticsearch connection. |
-| **File Management** | [File Management](./file-management.md) | Where uploaded files are stored: on the server, in Amazon S3 or in Cloudflare R2. |
+| **File Management** | [File Management](./file-management.md) | Where uploaded files are stored: on the server, in Amazon S3 or in Cloudflare R2, and copying files already uploaded onto Amazon S3 or Cloudflare R2. |
 | **Cache Management** | [Cache Management](./cache-management.md) | Clearing and rebuilding caches, and the storefront's full page cache. |
-| **About** | [About](./about.md) | The versions and services your store runs on. |
+| **About** | [About](./about.md) | The versions and services your store runs on, and a health check of the services it needs. |
 
 ## Differences in Bagisto 2.4
 
@@ -2114,7 +2141,7 @@ The header offer is a short promotional line with a link, shown in the top bar o
 
 ## Copyright content
 
-The copyright line is shown at the bottom of the storefront footer. It is saved per language, so choose the language at the top of the screen before you enter it, and repeat for each language your storefront offers.
+The copyright line is shown at the bottom of the storefront footer. It is saved per channel and per language, so choose the channel and language at the top of the screen before you enter it, and repeat for each channel and language your storefront offers.
 
 1. Go to **Configure >> General >> Content**.
 2. In **Copyright Content**, enter the text, such as `© 2026 Example Store. All rights reserved.`
@@ -2183,7 +2210,7 @@ The **Logo Image** replaces the Bagisto logo in the admin panel header, on the a
 
 <ImagePopup src="/images/configure/design-settings.png" alt="Design screen with the Admin Logo and Menu Category View sections" />
 
-The file types each field accepts are listed under its **Add Image** button: BMP, JPEG, JPG, PNG, WEBP or SVG for the logo, and ICO as well for the favicon. To change or remove an image later, point to it and use its **Replace** or **Delete** icon; the change applies when you save. The storefront's own logo and favicon are set per channel under [Channels](../settings/channels.md).
+The file types each field accepts are listed under its **Add Image** button: BMP, JPEG, JPG, PNG, WEBP or SVG for the logo, and ICO as well for the favicon. To change, save a copy of or remove an image later, point to it and use its **Replace**, **Download** or **Delete** icon; a replacement or removal applies when you save. The storefront's own logo and favicon are set per channel under [Channels](../settings/channels.md).
 
 ## Menu category view
 
@@ -2246,6 +2273,8 @@ If an **API Key** is left empty, the store uses the key set for that service in 
 <ImagePopup src="/images/configure/exchange-rates-schedule.png" alt="Scheduled Import section switched on, updating the rates daily at 03:00" />
 
 Scheduled updates run on the server's task scheduler. If the rates don't update at the set time, ask whoever manages your server to check that the scheduler is running. See [Scheduled Tasks](../getting-started/scheduled-tasks.md).
+
+From Bagisto 2.5.2, the store notices when the rates stop updating. If no update has succeeded for longer than the schedule allows, such as two days on a daily schedule, admin users whose role has the **Configure** permission get the *Exchange rates are out of date* notification, and the **Exchange rates** check on [System Health](./about.md#system-health) needs attention. Check the service's **API Key** and that the scheduler is running.
 
 ## Update the rates now
 
@@ -2587,10 +2616,27 @@ Razorpay takes payments in Indian rupees. After clicking **Place Order**, shoppe
 | **Merchant Name** | Your business name, shown in the Razorpay payment window. Up to 200 characters. |
 | **Merchant Description** | A short description shown in the payment window. Up to 200 characters. |
 | **Client ID** and **Client Secret** | Your live API keys from Razorpay, used while **Sandbox** is off. |
+| **Webhook Signing Secret** | The signing secret of the webhook you add in your Razorpay dashboard, used while **Sandbox** is off. |
 | **Sandbox** | Uses the test keys below, so no real payments are taken. |
 | **Test Mode Client ID** and **Test Mode Client Secret** | Your test API keys from Razorpay, used while **Sandbox** is on. |
+| **Webhook Test Signing Secret** | The signing secret of the webhook you add for Razorpay's test mode, used while **Sandbox** is on. |
 
 Razorpay appears at checkout only while the client ID and secret for the current mode have a value: the test pair while **Sandbox** is on, the live pair while it's off.
+
+If Razorpay charges shoppers a convenience fee on top of the order, the payment is accepted and the order is recorded at the cart total, without the fee. Before Bagisto 2.5.3, such a payment was refused and no order was placed.
+
+### Set up the Razorpay webhook
+
+From Bagisto 2.5.3, Razorpay can tell your store when an order is paid, so the order is placed even when the shopper's browser never comes back to the store, as can happen in the in-app browsers of Facebook and Instagram.
+
+1. In your Razorpay dashboard, add a webhook at your store's address followed by `/razorpay/payment/webhook`, such as `https://example.com/razorpay/payment/webhook`.
+2. Have it send the `order.paid` event.
+3. Note the webhook's secret.
+4. In Bagisto, go to **Configure >> Sales >> Payment Methods**.
+5. In the **Razorpay** section, enter the secret in **Webhook Signing Secret**, or in **Webhook Test Signing Secret** for a webhook in Razorpay's test mode.
+6. Click **Save Configuration**.
+
+Until the secret for the current mode is entered, the store refuses these messages and places Razorpay orders only when the shopper returns to the store.
 
 ## PayU
 
@@ -2634,7 +2680,7 @@ PayPal shows PayPal's own payment buttons on the checkout page in place of **Pla
 
 ## PayPal Standard
 
-PayPal Standard sends shoppers to PayPal's website to pay, and brings them back to the store afterwards. The order is created as **Pending** when the shopper returns. It's invoiced and moves to **Processing** once PayPal confirms to the store a payment that matches the order total.
+PayPal Standard sends shoppers to PayPal's website to pay, and brings them back to the store afterwards. The order is created as **Pending** when the shopper returns. It's invoiced and moves to **Processing** once PayPal confirms to the store a payment that matches the order total. From Bagisto 2.5.1, if the shopper pays and doesn't come back to the store, PayPal's confirmation places the order itself, and a confirmation counts only when the payment went to the email address in **Business Account**.
 
 <ImagePopup src="/images/configure/payment-paypal-standard.png" alt="PayPal Standard section with Status and Sandbox switched on" />
 
@@ -2691,28 +2737,30 @@ For orders you take yourself in the admin panel, see [Create Order](../orders/cr
 
 # Checkout
 
-The **Checkout** screen decides whether shoppers can buy at all, whether guests can check out, what the cart page offers, and how the mini cart behaves. These settings apply to the whole store.
+The **Checkout** screen decides whether shoppers can buy at all, whether guests can check out, what the cart page offers, whether customers can leave a note with their order, and how the mini cart behaves. These settings apply to the whole store, except **Order Note**, which is set per channel.
 
 ## Shopping cart
 
 1. Go to **Configure >> Sales >> Checkout**.
-2. In **Shopping Cart**, switch each setting described below on or off.
-3. Click **Save Configuration**.
+2. If your store has more than one channel, choose the channel at the top of the screen. Only **Order Note** differs from one channel to another.
+3. In **Shopping Cart**, switch each setting described below on or off.
+4. Click **Save Configuration**.
 
 <ImagePopup src="/images/configure/checkout-settings.png" alt="Shopping Cart and Mini Cart sections of the Checkout screen" />
 
-All four settings are on in a new store.
+In a new store, **Order Note** is off and the other four settings are on.
 
 | Setting | What it does |
 |---|---|
 | **Cart Page** | Turns buying on or off for the whole storefront. When it's off, the store works as a catalog: **Add To Cart**, **Buy Now** and the cart icon are hidden, product pages show a **Contact Us** button that opens a contact form, products can't be moved from the [wishlist](../customer/customer-account.md#wishlist) to the cart, and the cart and checkout pages can't be opened. |
-| **Allow guest checkout** | Lets shoppers place an order without signing in. When it's off, shoppers who go to checkout are sent to sign in first, and return to checkout afterwards. |
-| **Cross sell Products** | Shows cross-sell products on the cart page. How many are shown is set under [Cart View Page](./cart-view-page.md). |
+| **Allow Guest Checkout** | Lets shoppers place an order without signing in. When it's off, shoppers who go to checkout are sent to sign in first, and return to checkout afterwards. |
+| **Cross-Sell Products** | Shows cross-sell products on the cart page. How many are shown is set under [Cart View Page](./cart-view-page.md). |
 | **Estimated Shipping** | Shows **Estimate Shipping and Tax** on the cart page, where shoppers enter their destination to see the shipping and tax before checkout. |
+| **Order Note** | Adds an **Order Note** box at checkout, above the **Place Order** button, once the customer has chosen how to pay. Customers can write up to 1,000 characters, such as delivery instructions. The note shows on the order in the admin panel, in the new order email to the admin and on the customer's order page. Saved per channel. Available from Bagisto 2.5.3. |
 
 ### Require an account for particular products
 
-While **Allow guest checkout** is on, you can still require an account for particular products:
+While **Allow Guest Checkout** is on, you can still require an account for particular products:
 
 1. Go to **Catalog >> Products**.
 2. Open the product.
@@ -2739,7 +2787,7 @@ The mini cart is the drawer that opens from the cart icon in the storefront head
 
 ## Differences in Bagisto 2.4
 
-In Bagisto 2.4, **Summary** is in its own **My Cart** section on this screen.
+In Bagisto 2.4, **Summary** is in its own **My Cart** section on this screen, and there is no **Order Note** setting.
 
 # Order Settings
 
@@ -2800,6 +2848,8 @@ While the cart is below the minimum, shoppers can't go to checkout or place the 
 - **On the storefront**, **Reorder** adds the order's products to the customer's cart and opens the cart page. See [Customer Account](../customer/customer-account.md#orders).
 
 The button appears only on orders placed by a registered customer, and only while the ordered products can still be bought. Booking products are left out and have to be booked again. In the admin panel, only users allowed to create orders see the button. Both switches apply to the whole store.
+
+While a switch is off, reorder is blocked there completely, even from a saved or typed link, which shows a "not found" page. On Bagisto 2.5.2 and earlier, switching it off only hides the button.
 
 ## Order creation
 
@@ -3029,7 +3079,7 @@ The **Settings** section of the **Products** screen turns two storefront feature
 
 **Image Search Option:** Shows a camera icon in the storefront search bar, so shoppers can search by uploading a photo. The photo is recognized in the shopper's browser, or by an AI model when [AI image search](../generative-ai/image-search.md) is switched on under [Generative AI (Magic AI)](./magic-ai.md#enable-the-storefront-features).
 
-The **Products** screen also holds the [Storefront](./frontend.md), [Product View Page](./product-view-page.md), [Review](./review.md), [Social Share](./social-share.md), [Cart View Page](./cart-view-page.md), [Attribute](./attribute.md) and [Omnibus Price Disclosure](./omnibus.md) sections. The wishlist is turned on or off under [Customer Settings](./settings.md#wishlist).
+The **Products** screen also holds the [Storefront](./frontend.md), [Category View Page](./frontend.md#category-view-page), [Product View Page](./product-view-page.md), [Review](./review.md), [Social Share](./social-share.md), [Cart View Page](./cart-view-page.md), [Attribute](./attribute.md) and [Omnibus Price Disclosure](./omnibus.md) sections. The wishlist is turned on or off under [Customer Settings](./settings.md#wishlist).
 
 ## Differences in Bagisto 2.4
 
@@ -3037,7 +3087,7 @@ In Bagisto 2.4, the **Products** screen also has **Small Image**, **Medium Image
 
 # Storefront
 
-The **Storefront** section decides how products are listed on category and search pages when a shopper first opens them.
+The **Storefront** section decides how products are listed on category and search pages when a shopper first opens them. This page also covers the [Category view page configuration](#category-view-page) section that follows it on the screen.
 
 1. Go to **Configure >> Catalog >> Products**.
 2. If your store has more than one channel, choose the channel at the top of the screen.
@@ -3058,9 +3108,27 @@ All three settings are per channel.
 
 <ImagePopup src="/images/configure/products-storefront-listing.png" alt="Category page on the storefront with the sort order, page size and the list and grid buttons" />
 
+## Category view page
+
+The **Category view page configuration** section decides where a category's description appears on the category page, and whether a long one is shortened. It is available from Bagisto 2.5.3.
+
+1. Go to **Configure >> Catalog >> Products**.
+2. If your store has more than one channel, choose the channel at the top of the screen.
+3. In **Category view page configuration**, choose the **Description Position**.
+4. Switch **Collapsible Description** on or off.
+5. Click **Save Configuration**.
+
+Both settings are per channel, and their defaults keep the description above the products, shown in full.
+
+**Description Position:** **Above the Products**, the default, shows the description under the category banner, before the products. **Below the Products** moves it under the product list, so shoppers see the products first.
+
+**Collapsible Description:** Shows only the first lines of a long description, with a **Read More** button that expands it and **Read Less** to collapse it again. A description short enough to fit is shown in full, without the button. Search engines still read the whole description. Off by default.
+
+The description is shown only on categories whose **Display Mode** includes it; see [Categories](../category/create-category.md#settings).
+
 ## Differences in Bagisto 2.4
 
-In Bagisto 2.4, this section also holds **Allow customers to directly buy products**, which is in [Product View Page](./product-view-page.md) in Bagisto 2.5. The search settings of the Bagisto 2.4 **Search** section are under [Search Engines](./search-engines.md) in Bagisto 2.5.
+In Bagisto 2.4, this section also holds **Allow customers to directly buy products**, which is in [Product View Page](./product-view-page.md) in Bagisto 2.5. The search settings of the Bagisto 2.4 **Search** section are under [Search Engines](./search-engines.md) in Bagisto 2.5. Bagisto 2.4 has no **Category view page configuration** section, and always shows the description above the products.
 
 # Product View Page
 
@@ -3081,6 +3149,8 @@ The **Product view page configuration** section decides how many related and up-
 The related and up-sell products themselves are chosen on each product; see [Products](../product-types/products.md#related-up-sell-and-cross-sell-products).
 
 **Allow customers to directly buy products:** Shows a **Buy Now** button beside **Add To Cart** on the product page. Shoppers who click it go straight to checkout with that product. The button isn't shown while **Cart Page** is switched off under [Checkout](./checkout.md).
+
+From Bagisto 2.5.1, a Buy Now checkout holds only that product, and the rest of the shopper's cart is left as it was. The product is also added to their cart, so if they leave checkout without ordering, it's waiting there, and once the order is placed it's taken out of the cart again. On Bagisto 2.5.0, Buy Now empties the cart it starts from.
 
 ## Differences in Bagisto 2.4
 
@@ -3146,7 +3216,7 @@ The cart page can suggest cross-sell products below the items in the cart. The *
 
 Leave it empty to show all of them, or enter `0` to show none.
 
-The suggestions come from the cross-sell products chosen on the products in the cart, leaving out products that are already in the cart. Cross-sell products are chosen on each product; see [Products](../product-types/products.md#related-up-sell-and-cross-sell-products). They appear only while **Cross sell Products** is switched on under [Checkout](./checkout.md). The setting applies to the whole store.
+The suggestions come from the cross-sell products chosen on the products in the cart, leaving out products that are already in the cart. Cross-sell products are chosen on each product; see [Products](../product-types/products.md#related-up-sell-and-cross-sell-products). They appear only while **Cross-Sell Products** is switched on under [Checkout](./checkout.md). The setting applies to the whole store.
 
 # Attribute
 
@@ -3271,10 +3341,10 @@ Both settings apply to every channel. Customer groups are described in [Customer
 
 ## Email verification
 
-While **Allow Email Verification** is on, a new customer receives an email with a verification link and can't sign in until they open it. Until then, signing in shows *Verify your email account first.* It is off by default and applies to every channel.
+While **Enable Email Verification** is on, a new customer receives an email with a verification link and can't sign in until they open it. Until then, signing in shows *Verify your email account first.* It is off by default and applies to every channel.
 
 1. Go to **Configure >> Customer >> Settings**.
-2. In **Email Verification**, switch **Allow Email Verification** on or off.
+2. In **Email Verification**, switch **Enable Email Verification** on or off.
 3. Click **Save Configuration**.
 
 With verification on, the welcome email set under [Notifications](./notifications.md) is sent after the customer verifies their address, instead of straight after they sign up.
@@ -3351,7 +3421,9 @@ The customers who subscribe are listed under [Newsletter Subscriptions](../marke
 
 # Address
 
-The **Address** screen decides which address fields customers must fill in, and how many street address lines the address forms show. Both sections are saved per channel, so choose the channel at the top of the screen first when your store has more than one.
+The **Address** screen decides which address fields customers must fill in, how many street address lines the address forms show, and which countries customers can choose. All three sections are saved per channel, so choose the channel at the top of the screen first when your store has more than one.
+
+In the admin panel, the address forms follow the settings of the customer's channel. On Bagisto 2.5.1 and earlier, they follow the default channel's.
 
 ## Requirements
 
@@ -3363,7 +3435,7 @@ The **Address** screen decides which address fields customers must fill in, and 
 
 <ImagePopup src="/images/configure/customer-address.png" alt="Requirements and Information sections of the Address screen" />
 
-All three are on by default. The requirements apply on the storefront to the address forms in the customer account, the addresses at checkout and the **Estimate Shipping and Tax** form on the cart page. In the admin panel, they apply to the address form when you create an order.
+All three are on by default. The requirements apply on the storefront to the address forms in the customer account, the addresses at checkout and the **Estimate Shipping and Tax** form on the cart page. In the admin panel, the address form you create an order with marks **Country** and **State** as required or optional to match, but the admin panel still asks for a country, state and zip before it saves an address.
 
 ## Information
 
@@ -3373,7 +3445,24 @@ All three are on by default. The requirements apply on the storefront to the add
 
 The address forms show that many street address lines: in the customer account and at checkout on the storefront, and in the admin panel when you add a customer's address or create an order.
 
+## Countries
+
+**Allowed Countries** limits the countries customers can choose. It is available from Bagisto 2.5.2.
+
+1. Go to **Configure >> Customer >> Address**.
+2. In **Countries**, click **Allowed Countries**.
+3. Choose each country you sell to. Type in the field to find a country in the list.
+4. Click **Save Configuration**.
+
+Leave **Allowed Countries** empty to offer every country, which is how a new store starts. To offer every country again later, remove every country from the field and save.
+
+While countries are chosen, only those countries, and their states, are offered in the address forms of the customer account, at checkout and in **Estimate Shipping and Tax** on the cart page. An address in any other country is refused with *This store does not accept addresses in the selected country.* In the admin panel, a customer's address forms and the addresses of an order you create for them offer only the countries of the customer's channel.
+
 The address forms customers fill in are described in [Customer Account](../customer/customer-account.md#address), and adding an address in the admin panel in [Customers](../customer/create-customer.md).
+
+## Differences in Bagisto 2.4
+
+Bagisto 2.4 has no **Countries** section, so the storefront offers every country.
 
 # Google Captcha
 
@@ -3459,6 +3548,8 @@ The mail driver applies to the whole store.
 | **Password** | The password of that account. |
 
 The SMTP settings start with the values from the server's environment file, so they may already be filled in. The **Mail** card on the [About](./about.md) screen shows which driver is in use.
+
+From Bagisto 2.5.2, the store tells you when email can't be sent: **Brevo (API)** without a **Brevo API Key**, **SMTP** without a **Host**, or, on a store running in the **Production** environment, a **Host** that points at the server itself, such as the default `127.0.0.1`. Admin users whose role has the **Configure** permission then get the *Email is not configured* notification, and the **Email** check on [System Health](./about.md#system-health) needs attention.
 
 ### These settings are currently inactive
 
@@ -3586,6 +3677,8 @@ The result of **Test Connection** appears next to the button:
 
 Below the result, the host that was tested is shown. When the cluster answers, its version and cluster name follow.
 
+From Bagisto 2.5.2, the store also keeps checking the connection while Elasticsearch is in use. If the cluster stops answering, admin users whose role has the **Configure** permission get the *Search engine is not reachable* notification, and the **Search engine** check on [System Health](./about.md#system-health) needs attention.
+
 ### Build the index
 
 A cluster only returns products that have been indexed. Products are indexed only while **Enable External Search Engine** is on and **Default Search Engine** is **Elasticsearch**. After connecting a cluster for the first time, ask whoever manages the server to run the product indexer. From then on, a product is indexed again whenever it is created, updated or deleted. If your server runs background jobs through a queue, the queue has to be running for these updates. See [Scheduled Tasks](../getting-started/scheduled-tasks.md).
@@ -3614,9 +3707,25 @@ Uploaded files, such as product images, category banners and the logos in your s
 
 The **Storage** card on the [About](./about.md) screen shows which driver is in use.
 
+If you choose **Amazon S3** or **Cloudflare R2** before its screen has every setting it needs, the screen warns that the driver's settings are incomplete, and uploads keep going to the server's own disk until they are complete. **Amazon S3** needs the **Access Key ID**, **Secret Access Key**, **Region** and **Bucket**, and **Cloudflare R2** the **Account ID**, **Access Key ID**, **Secret Access Key** and **Bucket**, entered on its screen or in the server's environment file.
+
 ### Files already uploaded do not move
 
-Switching the driver changes where **new** uploads go. Files uploaded earlier stay where they were saved, but the store looks for them on the new storage, so copy them across before you switch, or they won't be found on the storefront.
+Switching the driver changes where **new** uploads go. Files uploaded earlier stay where they were saved, but the store looks for them on the new storage, so copy them across, as described below, or they won't be found on the storefront.
+
+### Copy existing files to Amazon S3 or Cloudflare R2
+
+From Bagisto 2.5.1, the **General** screen can copy the files already on the server's disk onto Amazon S3 or Cloudflare R2.
+
+1. Set up the [Amazon S3](#amazon-s3) or [Cloudflare R2](#cloudflare-r2) screen.
+2. Go to **Configure >> File Management >> General**.
+3. Choose that storage as the **Default Storage Driver**.
+4. Click **Save Configuration**. **Sync Existing Files** appears below the driver, with the number of files not on that storage yet, or *Everything is on the configured storage*.
+5. Click **Sync Existing Files**.
+
+The message *Sync started. Files are being copied in the background.* appears. The copy skips files the storage already holds and leaves the originals on the server, so if it stops partway, click the button again to finish it. It runs through the queue, so a store that uses a queue needs its queue worker running; see [Scheduled Tasks](../getting-started/scheduled-tasks.md). For a large store, ask your developer to run the copy on the server instead, as the hint under the button suggests.
+
+Until the copy finishes, files that haven't been copied yet can't be found on the storefront, so choose a quiet time to switch.
 
 ## Amazon S3
 
@@ -3730,7 +3839,11 @@ The **Full Page Cache** screen is available from Bagisto 2.4.10. There, **Cache 
 
 # About
 
-The **About** screen shows what your store runs on and which services it uses. There is nothing to change here, so the screen has no **Save Configuration** button. Open it when support asks which version you are on, or to confirm that a setting made elsewhere has taken effect.
+The **About** group has two screens. **General** shows what your store runs on and which services it uses, and **System Health** checks that the services your store needs are working. There is nothing to change on either, so neither has a **Save Configuration** button.
+
+## General
+
+Open this screen when support asks which version you are on, or to confirm that a setting made elsewhere has taken effect.
 
 Go to **Configure >> About >> General**. The information is grouped into cards in two columns.
 
@@ -3751,6 +3864,39 @@ The second column holds these cards:
 A value that isn't set up shows **Not Configured**.
 
 If this screen shows **Debug Mode** on while the environment is **Production**, ask whoever manages the server to turn debug mode off, because it can show technical details to visitors when something goes wrong.
+
+## System Health
+
+**System Health** runs a set of checks on the services your store depends on, such as the scheduler, the queue worker and email, and tells you which need attention. It is available from Bagisto 2.5.2.
+
+Go to **Configure >> About >> System Health**, or click **System Health** in the account menu of the header. Both are shown only to admin users whose role has the **Configure** permission.
+
+The top of the screen sums up the result, such as *Everything the store needs is working.* or *2 of 11 checks need attention.*, with the number of checks in each state. The checks follow in cards, grouped by state:
+
+- **Needs attention**: the check failed. The card says what is wrong and, where a setting can fix it, **Open settings** takes you to that configuration screen.
+- **Not confirmed yet**: the store hasn't seen the service run yet, for example a scheduler that was set up a moment ago. These cards are listed with the ones that need attention.
+- **Working**: the check passed.
+- **Not in use**: your store doesn't use the service, so there is nothing to check.
+
+| Check | What it looks at |
+|---|---|
+| **Queue worker** | Processes emails, imports and indexing in the background. Not in use when the store doesn't use a queue. |
+| **Failed jobs** | Background jobs that stopped with an error and wait for a retry. |
+| **Scheduler** | Runs timed tasks such as price rules, exchange rates and invoice reminders. See [Scheduled Tasks](../getting-started/scheduled-tasks.md). |
+| **Email** | Sends order, account and admin emails. It needs attention when no mail server, or no Brevo API key, is set up under [Email Settings](./email-settings.md). |
+| **Debug mode** | Must be off in production so error pages reveal nothing. |
+| **Store address** | The store address set on the server must match the address the store is served on, or links in emails will be wrong. |
+| **Search engine** | Answers storefront search and category listings. Checked only while an external search engine such as Elasticsearch is in use. See [Search Engines](./search-engines.md). |
+| **File storage** | Stores product images and other uploads. Checked only while **Amazon S3** or **Cloudflare R2** is chosen under [File Management](./file-management.md). |
+| **Real-time notifications** | Pushes new notifications to the admin panel without a reload. Checked only when your developer has set them up. |
+| **Exchange rates** | Keeps currency rates current. Checked only while **Scheduled Import** is on under [Exchange Rates](./exchange-rates-configurations.md) and the store has more than one currency. |
+| **Product index** | Holds the prices the storefront lists products by. |
+
+Most of these are fixed on the server, so pass the message on the card to your developer or hosting provider.
+
+### You're notified of problems
+
+You don't have to open this screen to find out about a problem. The store runs the checks in the background as admin users work in the admin panel, at most once every five minutes. When a check starts failing, admin users whose role has the **Configure** permission get a **System** notification in the bell, and the count beside **System Health** in the account menu goes up. When the check passes again, the notification is marked **Resolved**. See [Notifications](../getting-started/admin-panel.md#notifications).
 
 ## Differences in Bagisto 2.4
 
@@ -3863,6 +4009,8 @@ See [Products](../product-types/products.md#categories).
 
 The banner shows at the top of the page in every mode. The **Description** is required
 unless the mode is **Products Only**.
+
+From Bagisto 2.5.3, the description can be moved below the products, and a long one collapsed behind a **Read More** button. Both are set for each channel under **Configure >> Catalog >> Products**, in **Category view page configuration**, with **Description Position** (**Above the Products** by default, or **Below the Products**) and **Collapsible Description**.
 
 <ImagePopup src="/images/category/storefront-category-page.png" alt="Household category page on the storefront with its description, filters and products" />
 
@@ -3986,6 +4134,8 @@ After you upload a file, the **Image** tile shows a preview, and the **File** ti
 file's name. Point at the tile to show its icons: **Replace** picks another file, **Download**
 downloads the saved file, and **Delete** removes it. **Delete** isn't offered while the
 attribute's **Is Required** is on. Changes are kept when you save the product.
+
+An **Image** tile refuses any other file type as soon as you pick it, and names the types it takes. A file larger than your server accepts is refused the same way.
 
 ## Settings each type supports
 
@@ -4251,11 +4401,11 @@ The **Groups** panel has three columns:
 
 - **Main Column**: the groups shown in the wide main column of the product edit screen.
 - **Right Side Column**: the groups shown in the narrow column on the right.
-- **Unassigned Attributes**: the attributes that aren't in this family.
+- **Unassigned Attributes**: the attributes that aren't in this family. Type in its search box to find one by name.
 
 Each group becomes a section of the product edit screen, titled with the group's name, and
 each attribute in the group becomes a field, in the order shown here. System groups and
-system attributes come with every store, and their icons carry a small mark.
+system attributes come with every store, and their icons carry a small mark. Each column and group shows how many groups or attributes it holds, and an empty group reads **Drag attributes here**.
 
 ### Arrange groups and attributes
 
@@ -4271,21 +4421,34 @@ Your changes are kept only when you click **Save Attribute Family**.
 
 1. Click **Add Group**. The **Add New Group** dialog opens.
 2. Enter the **Code**. It must be different from the codes of the family's other groups.
-3. Enter the **Name**, the title of the section on the product edit screen.
+3. Enter the **Name**, the title of the section on the product edit screen. It must be different from the names of the family's other groups.
 4. Choose the **Column**: **Main Column** or **Right Side Column**.
+5. Under **Name in Each Locale**, enter the group's name in each language you want it translated into. Leave a locale empty to use the **Name**.
 
    <ImagePopup src="/images/attribute/family-add-group.png" alt="Add New Group dialog for a Care Instructions group in the Main Column" />
 
-5. Click **Add Group**. The group is added at the bottom of the column.
-6. Drag attributes into the group.
-7. Click **Save Attribute Family**.
+6. Click **Add Group**. The group is added at the bottom of the column.
+7. Drag attributes into the group.
+8. Click **Save Attribute Family**.
 
 ### Rename a group
 
-1. Click the group's name to select it.
-2. Click the name again. It turns into a text box.
-3. Type the new name.
+1. Click the pencil next to the group's name, or click the name of a selected group again. The name turns into a text box.
+2. Type the new name.
+3. Press **Enter**.
 4. Click **Save Attribute Family**.
+
+This changes the **Name**. If the group also has a name for the language the admin panel is shown in, the product edit screen keeps showing that one, so change it too. See [Name a group in each locale](#name-a-group-in-each-locale).
+
+### Name a group in each locale
+
+From Bagisto 2.5.2, the product edit screen titles each section with the group's name in the language the admin panel is shown in, and uses the **Name** for a language left empty. When a store upgrades from an earlier release, each existing group's name is copied into every locale.
+
+1. Click the group's name to select it.
+2. Click **Edit Group**. The **Edit Group** dialog opens with the group's **Name** and **Name in Each Locale**.
+3. Under **Name in Each Locale**, enter the group's name for each language.
+4. Click **Save Group**.
+5. Click **Save Attribute Family**.
 
 ### Remove an attribute
 
@@ -4304,8 +4467,9 @@ the field returns with its values.
 ### Delete a group
 
 1. Click the group's name to select it.
-2. Click **Delete Group**, and confirm if you're asked to.
-3. Click **Save Attribute Family**.
+2. Click **Delete Group**.
+3. Confirm the deletion.
+4. Click **Save Attribute Family**.
 
 A group that holds system attributes can't be deleted, and **This group contains system
 attributes. First move system attributes to another group and try again.** appears. Move
@@ -4560,15 +4724,17 @@ is 560 × 609 pixels. The empty tiles are labelled **Front**, **Next**, **Zoom**
   that opens, enter the **Alt Text** and **File Name**, or upload a new file under
   **Replace Image**.
 
+A file in another format, or larger than your server accepts, is refused as soon as you pick it, with a message under the images.
+
 When image generation is set up, the **Magic AI** button next to **Add Image** creates
 product images from a description. See
 [Generate Product Images](../generative-ai/generate-images.md).
 
 ### Videos
 
-Click **Add Video** to upload videos, such as MP4 or WebM files. Drag the videos to reorder
+Click **Add Video** to upload videos in MP4, MOV or WebM format. Drag the videos to reorder
 them. The largest video you can upload is set by **Allowed File Upload Size** in the
-[Attribute](../configure/attribute.md) configuration.
+[Attribute](../configure/attribute.md) configuration, or by your server's own limit if that is lower, and the section shows it. A video in another format, or over the limit, is refused as soon as you pick it.
 
 <ImagePopup src="/images/products/products-images-videos.png" alt="Images and Videos sections of the edit screen" />
 
@@ -4606,7 +4772,7 @@ To remove a product from a section, click **Delete** on its row.
 The number of related, up-sell and cross-sell products shoppers see is set in
 [Product View Page](../configure/product-view-page.md) and
 [Cart View Page](../configure/cart-view-page.md). Cross-sell products appear only while
-**Cross sell Products** is on in [Checkout](../configure/checkout.md#shopping-cart).
+**Cross-Sell Products** is on in [Checkout](../configure/checkout.md#shopping-cart).
 
 ### Price
 
@@ -4641,7 +4807,7 @@ don't have this section; each variant of a configurable product has its own weig
 | **Featured** | Marks the product as featured. Product carousels can be set to show only featured products. |
 | **Visible Individually** | Gives the product its own page and lists it in categories and search. Switch it off for products you only sell as part of another product. |
 | **Status** | Switch it on to sell the product. A disabled product doesn't appear on the storefront. |
-| **Guest Checkout** | Lets shoppers who aren't signed in buy the product. It only works when **Allow guest checkout** is on in [Checkout](../configure/checkout.md). If any product in the cart has it off, the shopper must sign in to check out. |
+| **Guest Checkout** | Lets shoppers who aren't signed in buy the product. It only works when **Allow Guest Checkout** is on in [Checkout](../configure/checkout.md). If any product in the cart has it off, the shopper must sign in to check out. |
 
 <ImagePopup src="/images/products/products-shipping-settings.png" alt="Shipping and Settings sections of the edit screen" />
 
@@ -4875,10 +5041,10 @@ new tab.
 ### Add or remove a variant
 
 - **Add Variant** opens a dialog with a list for each configurable attribute. Choose the
-  values and click **Add**. A combination that already exists isn't added twice.
+  values and click **Add**. A combination that already exists isn't added twice, and **This variant already exists** appears.
 - **Delete** on a variant's row removes the variant.
 
-Click **Save Product** to keep the change.
+Click **Save Product** to keep the change. A new variant's SKU is made from the product's SKU and its values, and the SKU you give it with **Edit** before saving is the one it keeps. On Bagisto 2.5.2 and earlier, saving two or more new variants at once, or a variant removed and added back in the same save, fails with an error, so save after each new variant there.
 
 <ImagePopup src="/images/configurable-product/add-variant.png" alt="Add Variant dialog with a list for each configurable attribute" />
 
@@ -4957,12 +5123,12 @@ The **Downloadable Links** section lists the files shoppers can buy.
 3. Enter the **Price** added to the product price when a shopper chooses this link. Enter
    `0` for no extra charge.
 4. Enter **Download Allowed**, the number of times a shopper can download the file for
-   each one they buy.
+   each one they buy. Enter `0` for unlimited downloads; from Bagisto 2.5.1 the form accepts it.
 5. Choose the **File Type**: **File** to upload the file, or **URL** to link to a file
    stored elsewhere.
-6. Upload the **File**, or enter the **URL**.
+6. Under **File**, click **Choose File** and pick the file, or enter the **URL**. The chosen file's name appears beside the button, and the bin next to it clears it.
 7. To offer a free preview of this link, choose the **Sample Type**.
-8. Upload the **Sample**, or enter its **URL**.
+8. Under **Sample**, click **Choose File** and pick the sample, or enter its **URL**.
 9. Click **Save**.
 10. Click **Save Product**.
 
@@ -4979,7 +5145,7 @@ product page, such as a first chapter.
 1. In **Downloadable Samples**, click **Add Sample**. A panel titled **Link** opens.
 2. Enter the **Title**.
 3. Choose the **File Type**: **File** or **URL**.
-4. Upload the **File**, or enter the **URL**.
+4. Under **File**, click **Choose File** and pick the file, or enter the **URL**.
 5. Click **Save**.
 6. Click **Save Product**.
 
@@ -4991,12 +5157,12 @@ product page, such as a first chapter.
 
 The product page lists the **Samples** anyone can download, and the **Links** to buy, each
 with its price and, when it has one, a **Sample**. Shoppers must tick at least one link before they can
-add the product to the cart.
+add the product to the cart. A downloadable product has no quantity: it goes into the cart once, and adding it again doesn't raise the quantity.
 
 <ImagePopup src="/images/downloadable-product/output.png" alt="Downloadable product page with Samples and Links" />
 
 After the order is invoiced, shoppers download their files from **Downloadable Products** in
-their account, which also shows how many downloads they have left. See
+their account, which also shows how many downloads they have left, or **Unlimited**. See
 [Customer Account](../customer/customer-account.md).
 
 # Grouped Product
@@ -5104,7 +5270,7 @@ products already chosen, and a **Total Amount** that updates as shoppers choose.
 - For **Select** and **Radio** options, shoppers can change the quantity of the product
   they choose.
 - For **Checkbox** and **Multiselect** options, each product's **Default Qty** is used.
-- A **Select**, **Radio** or **Multiselect** option that isn't required also offers **None**.
+- A **Select**, **Radio** or **Multiselect** option that isn't required also offers **None**. A shopper who leaves it on **None** buys the bundle without that option. On Bagisto 2.5.2 and earlier, a **Select** or **Radio** option left on **None** stops the bundle being added to the cart.
 
 <ImagePopup src="/images/bundle-product/output.png" alt="Bundle product page with the Select Jeans and Select Jacket options" />
 
@@ -5527,11 +5693,11 @@ The **Addresses** card lists the customer's saved addresses. The default one is 
 To add an address:
 
 1. Click **Create** on the **Addresses** card. The **Create Address** panel opens.
-2. Enter the **Company Name** and **Vat ID**, if the address has them.
+2. Enter the **Company Name** and **Tax ID (VAT, GSTIN, etc.)**, if the address has them.
 3. Enter the **First Name**, **Last Name**, **Email**, **Phone** and **Street Address**.
 4. Enter the **City** and **Post Code**.
 5. Choose the **Country**, then the **State**. The state is a list when the country has states,
-   and a text field otherwise.
+   and a text field otherwise. **Country** offers only the countries allowed on the customer's channel.
 6. Tick **Default Address** to make it the customer's default address.
 7. Click **Save Address**.
 
@@ -5544,7 +5710,8 @@ Each address also has:
 - **Set as Default**: make it the default address. It appears on addresses that aren't the
   default.
 
-The number of **Street Address** lines is set in [Address](../configure/address.md#information).
+The **Create Address** and **Edit Address** panels follow the customer's channel settings in [Address](../configure/address.md): the number of **Street Address** lines, which read **Street Address Line 1**, **Street Address Line 2** and so on when there's more than one, and the countries **Country** offers. Before Bagisto 2.5.2 they followed the default channel instead.
+
 Customers manage their own details and addresses on the storefront; see
 [Customer Account](./customer-account.md).
 
@@ -5765,6 +5932,8 @@ nothing appears on the storefront until you've approved it under **Customers >> 
 
 The shopper sees *Review submitted successfully.*, and the review is held as **Pending**.
 
+From Bagisto 2.5.2, each new review also appears in the admin panel's [notifications](../getting-started/admin-panel.md#notifications) as *New review awaiting approval*, for admins whose role can see reviews.
+
 Signed-in customers can write reviews while **Allow Customer Review** is on. While **Allow Guest
 Review** is also on, shoppers who aren't signed in can write them too, and they enter their
 **Name** with the review. Both settings are described in [Review](../configure/review.md), along
@@ -5873,6 +6042,7 @@ their requests with the **ID**, **Type**, **Date**, **Message** and **Status**.
 
 The request is listed as **Pending**. The customer receives an email about the request, and so
 does the admin email address set in [Email Settings](../configure/email-settings.md).
+From Bagisto 2.5.2, the request also appears in the admin panel's [notifications](../getting-started/admin-panel.md#notifications) as *New data update request* or *New data deletion request*.
 
 ### Revoke a request
 
@@ -6045,14 +6215,14 @@ some Order(s) are pending or processing state.*
 To add an address:
 
 1. Click **Add Address**.
-2. Fill in the **Company Name**, **First Name**, **Last Name**, **Email**, **Vat ID**,
+2. Fill in the **Company Name**, **First Name**, **Last Name**, **Email**, **Tax ID (VAT, GSTIN, etc.)**,
    **Street Address**, **Country**, **State**, **City**, **Post Code** and **Phone**.
 3. Tick **Set as Default** to make it the default address.
 4. Click **Save**.
 
 The menu on each address (the three dots) has **Edit**, **Delete** and, on addresses that aren't
-the default, **Set as Default**. Which address fields are required, and how many street lines the
-form has, is set in [Address](../configure/address.md).
+the default, **Set as Default**. Which address fields are required, how many street lines the
+form has and which countries **Country** offers is set in [Address](../configure/address.md).
 
 ## Orders
 
@@ -6063,7 +6233,7 @@ form has, is set in [Address](../configure/address.md).
 
 The order page shows the items with their status, the totals, the shipping and billing addresses,
 and the shipping and payment methods. The **Invoices**, **Shipments** and **Refunds** tabs appear
-once the order has them.
+once the order has them. When the customer left a note at checkout, it's shown as **Order Note**; see [Checkout](../configure/checkout.md#shopping-cart).
 
 <ImagePopup src="/images/customer/account-order-view.png" alt="An order in My Account with the Reorder button and the Information, Invoices, Shipments and Refunds tabs" />
 
@@ -6159,6 +6329,8 @@ The title shows the order number, such as **Order #12**, with the order's status
 
 If the order contains booking products that customers aren't allowed to cancel, a **Non-Cancellable Booking Items** notice appears. You can still cancel those items as an admin.
 
+From Bagisto 2.5.3, customers can leave a note at checkout, such as delivery instructions, while **Order Note** is on for the channel in [Checkout](../configure/checkout.md#shopping-cart). The note is shown in an **Order Note** box above the order items, and in the new order email sent to the admin.
+
 ### Order items and totals
 
 **Order Items** lists each product with its price per unit and quantity, its options, its **SKU**, and how many units are **Ordered**, **Invoiced**, **Shipped**, **Refunded** and **Canceled**. On the right of each product are its **Price**, **Tax**, **Discount** (when the order has one) and **Sub Total**. Whether prices include tax follows the display settings in [Taxes](../configure/taxes.md).
@@ -6174,7 +6346,7 @@ Below the products are the order totals:
 | **Grand Total** | What the customer pays for the order. |
 | **Total Paid** | The amount invoiced so far. |
 | **Total Refund** | The amount refunded so far. |
-| **Total Due** | The grand total minus the amount invoiced. A canceled order shows 0. |
+| **Total Due** | The grand total minus the amount invoiced and the price of any canceled quantities. A canceled order shows 0. |
 
 ### Comments
 
@@ -6252,7 +6424,7 @@ Bagisto works out the status again each time you invoice, ship, refund or cancel
 | You ship part or all of the order. | **Processing** or **Completed**, or **Pending Payment** if an invoice is still **Pending** |
 | Everything that wasn't canceled or refunded is invoiced and shipped, and no invoice is **Pending**. | **Completed** |
 | You refund part of the order. | Usually stays **Processing** or **Completed**. If you refund everything that hasn't shipped and the rest is shipped, the order becomes **Completed**. |
-| The payments you record for a **Pending** invoice in [Transactions](transactions.md) reach its total. | **Processing**, or **Completed** once the order has a shipment. Check the order's status afterwards, especially when only part of it is shipped. |
+| The payments you record for a **Pending** invoice in [Transactions](transactions.md) reach its total. | **Completed** if everything that wasn't canceled or refunded is invoiced and shipped, otherwise **Processing**. |
 | Everything is refunded, or refunded and canceled. | **Closed** |
 | You cancel an order before anything is invoiced. | **Canceled** |
 | You cancel an order after invoicing part of it. | The invoiced part carries on: **Processing**, **Completed** or **Closed** |
@@ -6292,13 +6464,15 @@ Before you start:
 
 1. Go to **Sales >> Orders**.
 2. Click **Create Order**. The **Select Customer** panel opens.
-3. In **Search by email or name**, type at least two letters of the customer's name or email.
+3. In **Search by email or name**, type at least two letters of the customer's name or email. Each match shows the customer's name and email, and the channel they belong to.
 
    <ImagePopup src="/images/orders/select-customer.png" alt="Select Customer panel with a matching customer listed" />
 
 4. Click the customer. The **Create Order for** page opens with the customer's name.
 
 Starting an order doesn't change the customer's own cart on the storefront.
+
+The order is made on the customer's channel. The products you can add, the countries you can choose and the number of street address lines all follow that channel's settings.
 
 ### Create a customer for the order
 
@@ -6315,17 +6489,17 @@ If no customer matches, the panel shows **No customers found**.
 The steps of the order are on the left. On the right, the customer's own **Cart Items**, **Wishlist Items**, **Compare Items** and **Recent Order Items** are listed, each with **Add to Cart**, so you can add a product the customer already chose.
 
 1. In **Cart Items** on the left, click **Add Product**. The **Search Products** panel opens.
-2. Search for the product by name. Each result shows its SKU and, except for booking products, how many are available.
-3. Enter the **Qty**.
+2. Search for the product by name. Only products available in the customer's channel are found. Each result shows its SKU and, except for booking products, how many are available.
+3. Enter the **Qty**. Downloadable and grouped products have no **Qty** here.
 4. Click **Add To Cart**.
 5. If the product needs options chosen, such as a configurable, bundle, downloadable or booking product, the **Configuration** panel opens. Choose the options.
 6. Click **Add to Cart**.
 
    <ImagePopup src="/images/orders/create-order-cart.png" alt="Create Order page with a product in Cart Items and the customer's cart, wishlist, compare and recent order panels" />
 
-For a booking product, the **Configuration** panel asks for the date and slot, or the dates for a rental, and the **Quantity**.
+For a booking product, the **Configuration** panel asks for the date and slot, or the dates for a rental, and the **Quantity**. For a bundle product, an option that isn't required can be left on **None**.
 
-The product is listed in **Cart Items** with its SKU, its price per unit and quantity, and **See Details** for the options you chose. Use the **-** and **+** buttons to change the quantity. To take a product out, click **Delete**.
+The product is listed in **Cart Items** with its SKU, its price per unit and quantity, and **See Details** for the options you chose. Use the **-** and **+** buttons to change the quantity; a downloadable product doesn't have them. To take a product out, click **Delete**.
 
 ## Choose the addresses
 
@@ -6341,9 +6515,11 @@ The **Address** step appears once the cart has a product.
 ### Add a new address
 
 1. Under **Billing Address** or **Shipping Address**, click **Add Address**.
-2. Fill in **Company Name**, **Vat ID**, **First Name**, **Last Name**, **Email**, **Street Address**, **Country**, **State**, **City**, **Zip/Postcode** and **Phone**.
+2. Fill in **Company Name**, **Tax ID (VAT, GSTIN, etc.)**, **First Name**, **Last Name**, **Email**, **Street Address**, **Country**, **State**, **City**, **Zip/Postcode** and **Phone**.
 3. To keep the address on the customer's account, tick **Save this to address book**.
 4. Click **Save**.
+
+**Street Address** has as many lines as **Lines in a Street Address** sets for the customer's channel. From Bagisto 2.5.2, **Country** lists only the **Allowed Countries** set for that channel, or every country when none are set. Both are in [Address](../configure/address.md).
 
 To change an address, click **Edit Address**. If you change an address after choosing shipping or payment, an **Address updated** notice asks you to click **Proceed** again, so the rates and totals are worked out for the new address.
 
@@ -6381,6 +6557,8 @@ The order page opens. The order starts as **Pending**, the customer receives the
 ## Reorder
 
 To place an existing order again, open it and click **Reorder**. The **Create Order for** page opens with the same products in the cart. See [Actions on an order](orders.md#actions-on-an-order).
+
+While **Admin Reorder** is off in [Order Settings](../configure/orders-settings.md#allow-reorder), the button is hidden and a saved reorder link doesn't open either.
 
 ## Settings that affect admin orders
 
@@ -6423,6 +6601,7 @@ When **Automatically generate the invoice after placing an order** is on for **C
 | **Pending** | Not paid yet. The **Invoices** screen shows how many days are left, such as **3 day(s) left**, or **Overdue by 2 day(s)** once the due date has passed. The due date is the invoice date plus **Due Duration** in [Invoice Settings](../configure/invoice-settings.md#payment-terms). |
 | **Paid** | Paid. |
 | **Overdue** | Marked as overdue, with how many days it's overdue. |
+| **Refunded** | The invoice has been refunded. Bagisto itself doesn't set this status; a payment extension can. |
 
 A **Pending** invoice becomes **Paid** when the transactions recorded for it add up to its total. Payment reminders are sent only for invoices you set to **Overdue**, as often as [Invoice Reminders](../configure/invoice-settings.md#invoice-reminders) allows. A scheduled task sends them; see [Scheduled Tasks](../getting-started/scheduled-tasks.md).
 
@@ -6447,6 +6626,8 @@ Your role needs the **Edit** permission under **Sales >> Invoices**.
 5. Click **Agree**.
 
 You'll see **Selected invoice updated successfully.** Changing the status here doesn't change the order's status or add a transaction.
+
+A **Refunded** invoice, or one whose transactions add up to its total, such as an invoice created with **Create Transaction** ticked, keeps its status. If the selection includes one, no invoice is changed, and a message names those invoices, such as **Invoices #3, #5 are refunded or paid through their transactions, so their status cannot be changed.**
 
 ## The invoice page
 
@@ -6494,8 +6675,9 @@ Only products that need shipping can be shipped. Virtual and downloadable produc
 
 You'll see **Shipment created successfully**, and the shipment is listed in the order's **Shipments** card.
 
-- **Qty. To Ship** can only be entered for the source you chose, and only when that source has the product in stock.
-- The quantity can't be more than is left to ship, or more than the source has in stock. Otherwise, or when every quantity is 0, you'll see **Qty. Invalid**.
+- **Qty. To Ship** can only be entered for the source you chose, and only when that source has the product in stock or the product doesn't manage its stock.
+- A product that doesn't manage its stock shows a **Stock Not Managed** notice, and its **Qty. Available** reads **Not Tracked**. It can ship from any of the listed sources, and shipping it doesn't change stock levels.
+- The quantity can't be more than is left to ship, or, for a product that manages its stock, more than the source has in stock. Otherwise, or when every quantity is 0, you'll see **Qty. Invalid**.
 - When a product has a return request, the panel shows **An RMA request is available for the product with a quantity of** and the requested quantity, and that quantity is taken off what you can ship. See [RMA](rma.md).
 - You can ship before or after invoicing. If an invoice of the order is still **Pending**, shipping moves the order to **Pending Payment**. See [Order statuses](orders.md#order-statuses).
 - Shipments can't be edited or deleted.
@@ -6645,7 +6827,7 @@ You'll see **Transaction saved successfully.** Instead, you'll see:
 - **Transaction Amount zero** when the amount isn't more than 0;
 - **Transaction Amount exceeds** when the invoice's transactions would add up to more than its total.
 
-When the invoice's transactions add up to its total, the invoice becomes **Paid** and the order moves to **Processing**, or **Completed** if it has a shipment. Check the order's status afterwards. Transactions can't be edited or deleted.
+When the invoice's transactions add up to its total, the invoice becomes **Paid** and the order's status is worked out again: **Completed** if everything that wasn't canceled or refunded is invoiced and shipped, otherwise **Processing**. See [Order statuses](orders.md#order-statuses). Transactions can't be edited or deleted.
 
 ## Record a payment while invoicing
 
@@ -6659,7 +6841,7 @@ A transaction for the invoice's total is added with the invoice's status. See [C
 
 ## Permissions
 
-A role needs **Transactions** under **Sales**, with **View**. The arrow that opens **Transaction Details** also needs **View** under **Shipments**.
+A role needs **Transactions** under **Sales**, with **View**.
 
 # Bookings
 
@@ -6893,7 +7075,7 @@ The request opens with the status **Pending Review**.
 - An order can still be listed after its items were refunded or canceled on the order; the form then says **Item not available for RMA**.
 - **Return/Refund** is offered when part of the item is invoiced and not refunded, up to that quantity.
 - **Cancel-items** is offered when part of the item isn't invoiced or canceled, up to that quantity.
-- In the admin panel, the quantity limit doesn't subtract quantity already in other requests, so check the item's requests first.
+- The quantity also can't be more than the item's ordered quantity less what earlier requests for it already claim. A larger quantity is refused when you click **Save**.
 
 ### The request page
 
@@ -7044,7 +7226,7 @@ No email is sent when a customer cancels, solves or reopens a request. Customers
 
 A role needs **RMA** under **Sales**, with:
 
-- **RMA Requests** to see and handle requests, and **Create** to create them. Opening a request from the **Requests** screen also needs **Create**;
+- **RMA Requests** to see, open and handle requests, and **Create** to create them;
 - **RMA Reasons**, **RMA Rules**, **RMA Statuses** and **Custom Fields**, each with **Create**, **Edit** and **Delete** as needed.
 
 # EU Withdrawal
@@ -7467,6 +7649,8 @@ The **Email Templates** list shows each template's **ID**, **Name** and **Status
 
 The email's subject line isn't part of the template. You set it on the [campaign](campaigns.md). The sender name and address come from [Email Settings](../configure/email-settings.md).
 
+From Bagisto 2.5.3, an **Unsubscribe** link is added at the foot of every campaign email, so the template doesn't need one of its own. See [The unsubscribe link](campaigns.md#the-unsubscribe-link).
+
 # Events
 
 An event is the date a campaign is sent on, such as Black Friday or your store's anniversary. [Campaigns](campaigns.md) use events to decide when to send. Bagisto also includes a **Birthday** event, which sends a campaign to each customer on their birthday.
@@ -7543,18 +7727,24 @@ Who receives the email depends on the **Customer Group**:
 | Customer Group | Who receives the email |
 |---|---|
 | **General**, **Wholesale** or another customer group | Customers in that group whose account has the newsletter option switched on |
-| **Guest** | People on the **Newsletter Subscriptions** list whose entry isn't linked to a customer account |
+| **Guest** | People on the **Newsletter Subscriptions** list whose entry isn't linked to a customer account and has **Subscribed** set to **True** |
 | **General**, **Wholesale** or another customer group, with the **Birthday** event | Customers in that group whose account has the newsletter option switched on and whose birthday is today |
 
 Someone who subscribed in the storefront footer while signed out counts as a guest until they create an account with that email address. The emails are queued and sent in the background, so a long list can take a while to deliver.
 
-::: warning Check the list before a Guest campaign
-Before a **Guest** campaign's event date, open **Marketing >> Communications >> Newsletter Subscriptions** and delete the entries of people who asked to unsubscribe, rather than only setting **Subscribed** to **False**.
+::: warning Before Bagisto 2.5.3, check the list before a Guest campaign
+Earlier releases send a **Guest** campaign to every entry that isn't linked to a customer account, even one with **Subscribed** set to **False**. On those releases, open **Marketing >> Communications >> Newsletter Subscriptions** before the event date and delete the entries of people who asked to unsubscribe.
 :::
 
 ::: tip There's no test send
 To try a campaign, use an event dated today and a customer group that holds only your own test account.
 :::
+
+## The unsubscribe link
+
+From Bagisto 2.5.3, every campaign email ends with an **Unsubscribe** link, which mail apps that offer their own unsubscribe button also use. Clicking it removes the email address from **Newsletter Subscriptions** and clears the newsletter option on every customer account with that address, so no campaign reaches it again, whichever customer group the campaign is for. The shopper lands on the storefront home page with *You have successfully unsubscribed to our newsletter.*, or *This unsubscribe link is no longer valid.* when the address has already been removed.
+
+To give every recipient a link that works, sending a campaign adds each customer it goes to who isn't on the **Newsletter Subscriptions** list yet to that list.
 
 ## Manage campaigns
 
@@ -7574,7 +7764,7 @@ Newsletter subscribers are the people who agreed to receive your marketing email
 
 <ImagePopup src="/images/marketing/newsletter-footer.png" alt="The newsletter sign-up form in the storefront footer with an email field and the Subscribe button" />
 
-Shoppers who subscribe in the footer get a confirmation email with a link to unsubscribe. Customers can also unsubscribe at any time by clearing **Subscribe to newsletter** on their profile.
+Shoppers who subscribe in the footer get a confirmation email with a link to unsubscribe. From Bagisto 2.5.3, every campaign email carries an **Unsubscribe** link too, and either link removes the email address from this list and clears the newsletter option on every customer account with that address. See [The unsubscribe link](campaigns.md#the-unsubscribe-link). Customers can also unsubscribe at any time by clearing **Subscribe to newsletter** on their profile.
 
 ## View subscribers
 
@@ -7595,7 +7785,7 @@ There's no button to add subscribers yourself, because people subscribe from the
 
 When the subscriber has a customer account, the newsletter option on their account changes too.
 
-To remove someone from the list completely, click the delete icon of the subscriber. Deleting also clears **Subscribe to newsletter** on their customer account. For someone without a customer account who asked to unsubscribe, delete their entry, so that [Guest campaigns](campaigns.md#when-campaigns-are-sent) can't reach them.
+To remove someone from the list completely, click the delete icon of the subscriber. Deleting also clears **Subscribe to newsletter** on their customer account. From Bagisto 2.5.3, [Guest campaigns](campaigns.md#when-campaigns-are-sent) skip entries with **Subscribed** set to **False**. On earlier releases, delete the entry of someone without a customer account who asked to unsubscribe, so that Guest campaigns can't reach them.
 
 # URL Rewrites
 
@@ -7749,7 +7939,7 @@ CMS pages are the content pages of your storefront, such as About Us, your shipp
 
 ## The pages list
 
-Go to **CMS** to see your pages. The **Pages** list shows each page's **ID**, **Page Title** and **URL Key**, with icons to view the page on the storefront, edit it and delete it. Click **Export** to download the list as **CSV**, **XLS** or **XLSX**.
+Go to **CMS** to see your pages. The **Pages** list shows each page's **ID**, **Channel**, **Page Title** and **URL Key**, with icons to view the page on the storefront, edit it and delete it. Click **Export** to download the list as **CSV**, **XLS** or **XLSX**.
 
 <ImagePopup src="/images/cms/pages.png" alt="The CMS Pages list with the ten pages a new store includes" />
 
@@ -7774,15 +7964,19 @@ You see "CMS created successfully." **Content**, **URL Key**, **Title** and at l
 
 | Setting | What it does |
 |---|---|
-| **Content** | The body of the page. Only basic formatting is kept: headings, text styles, links, lists, images and tables. Scripts, embedded videos, frames, forms and most inline styles are removed when you save. Once Magic AI and text generation are switched on, the editor's **Magic AI** button can [draft the content for you](../generative-ai/generate-content.md). |
+| **Content** | The body of the page. Only basic formatting is kept: headings, text styles, links, lists, images and tables. Scripts, embedded videos, frames, forms and some inline styles are removed when you save. The storefront shows what's kept as the editor does, including lists, tables, floated images and links that open in a new tab; before Bagisto 2.5.2 much of this formatting was lost on the storefront. Once Magic AI and text generation are switched on, the editor's **Magic AI** button can [draft the content for you](../generative-ai/generate-content.md). |
 | **Meta Title** | The page title search engines show |
-| **URL Key** | The last part of the page's address, after `/page/`. For example, `size-guide` opens at `/page/size-guide`. Use letters and numbers separated by single hyphens, with no spaces. Each URL key must be unique. |
+| **URL Key** | The last part of the page's address, after `/page/`. For example, `size-guide` opens at `/page/size-guide`. Use letters and numbers separated by single hyphens, with no spaces. Another page on one of the same channels can't use the same URL key. |
 | **Meta Keywords** | Keywords for search engines |
 | **Meta Description** | The short description search engines show under the title |
 | **Title** | The page's title. It's labelled **Page Title** when you edit the page. |
 | **Channels** | The channels that show the page |
 
 The **SEO** section previews how the page may look in search results, with the **Meta Title**, the page address and the **Meta Description**.
+
+### Pages on different channels can share a URL key
+
+From Bagisto 2.5.3, a URL key has to be unique only among the channels a page is shown on. Each channel can have its own page at the same address, such as a separate `/page/shipping-policy` for each country's store. When another page on one of the same channels already uses the URL key, saving shows *The URL Key has already been taken.* On earlier releases, a URL key must be unique across the whole store.
 
 ## Edit a page in each language
 
